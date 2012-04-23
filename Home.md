@@ -77,23 +77,35 @@ To be filled out:
 	* Finding elements
 		To find a single element on the page, you can use `A.one()`. To find a collection of elements, you can use `A.all(selector)`.
 		Here are some examples of finding elements on the page:
-		*Getting the first div on the page* `A.one('div');`
-		*Getting an element with the class of `message`* `A.one('.message');`
-		*Getting an element with an id of `message`* `A.one('#message');`
-		*Getting an element with a rel attribute set to message* `A.one('[rel=message]');`
+
+		**Grabbing the first div on the page**
+
+		    A.one('div');
+
+		**Grabbing an element with the class of `message`**
+
+		    A.one('.message');
+
+		**Grabbing an element with an id of `message`**
+
+		    A.one('#message');
+
+		**Grabbing an element with a rel attribute set to message**
+
+		    A.one('[rel=message]');
 
 		Let's say you ran any of those methods and there were multiple elements with a class of `message`. If you use `A.one` it will give you the first one it finds.
 		Often, you'll want all of the items matching it, in that case run `A.all`.
 		Another key difference is that if `A.one` doesn't find an element, it returns null. However, `A.all` will *always* return a collection. If it doesn't find anything, it's an empty collection.
 
-		*Quick note:*
+		**Quick note:**
 			There is often some debate about which method to use or if there should even be two methods. The argument for using `A.one` even though you have to wrap subsequent calls with an if call, boils down to performance and application stability.
 			The argument for using `A.all` is ease of use and fast development. You can use which ever you feel comfortable with, but we choose `A.one` more often than not, even with the `if` call. Why? Because 1, if an element does not exist where we think it should, code that relies on it existing later is likely to cause bugs if instead of returning null, you keep executing as if it is there.
 			The other reason is because most of the time, we want a single element via ID, and this is much faster using `A.one`.
 
 
 
-		## Selectors
+		### Selectors
 		In AlloyUI we've added extensions to the default YUI3 selectors that we borrowed the ideas for from jQuery and Sizzle. Most of the common ones from jQuery are there, such as :checkbox, :checked, :input, :button, :hidden, :text, :header, :visible, etc.
 		This means you could get all of the checked checkboxes on the page with `A.all(':checkbox:checked')` or the first header (h1-h6) on the page with `A.one(':header')`.
 
@@ -102,90 +114,200 @@ To be filled out:
 		And there are only 3 directions you'll really ever want to go: up, down, or across.
 		Let's assume you have an element assigned to a variable called `myElement`.
 
-		## Moving down
+		### Moving down
 		Very often, you'll want to find some children of the current element(s). This is pretty easy, as any object that you get back from `A.one` or `A.all` also has `.one` and `.all` methods, and they behave the same way.
 		So let's say you want to find some child or children of myElement that has the CSS class of '.custom-child'.
 
-		*Grabbing the first child of myElement matching a selector*: `myElement.one('.custom-child');`
-		*Grabbing the all children of myElement matching a selector*: `myElement.all('.custom-child');`
+		**Grabbing the first child of myElement matching a selector**
 
-		## Moving up
+		    myElement.one('.custom-child');
+
+		**Grabbing the all children of myElement matching a selector**
+
+		    myElement.all('.custom-child');
+
+		### Moving up
 		When you want to move up, there's only a couple of operations you want to do: grab the first ancestor you find, grab all of the ancestors of the current element, or grab an ancestor or ancestors that match a specific selector.
 
-		*Grabbing the first ancestor*: `myElement.ancestor();`
-		*Grabbing the first ancestor matching a selector*: `myElement.ancestor('.custom-parent');`
-		*Grabbing all of the ancestors*: `myElement.ancestors();`
-		*Grabbing all of the ancestors that match a specific selector*: `myElement.ancestors('.custom-parent');`
+		**Grabbing the first ancestor**
 
-		## Moving across
+		    myElement.ancestor();
+
+		**Grabbing the first ancestor matching a selector**
+
+		    myElement.ancestor('.custom-parent');
+
+		**Grabbing all of the ancestors**
+
+		    myElement.ancestors();
+
+		**Grabbing all of the ancestors that match a specific selector**
+
+		    myElement.ancestors('.custom-parent');
+
+		### Moving across
 		There are often a couple of things you may want to do with elements on the same level as the current element(s) you have.
 
-		*Grabbing all siblings of the current element*: `myElement.siblings()`
-		*Grabbing all siblings of the current element matching a selector*: `myElement.siblings('.custom-sibling');`
-		*Grabbing the next element*: `myElement.next();`
-		*Grabbing the next element that matches a selector*: `myElement.previous('.custom-sibling');`
-		*Grabbing the previous element*: `myElement.previous();`
-		*Grabbing the previous element that matches a selector*: `myElement.previous('.custom-sibling');`
+		**Grabbing all siblings of the current element**
+
+		    myElement.siblings()
+
+		**Grabbing all siblings of the current element matching a selector**
+
+		    myElement.siblings('.custom-sibling');
+
+		**Grabbing the next element**
+
+		    myElement.next();
+
+		**Grabbing the next element that matches a selector**
+
+		    myElement.previous('.custom-sibling');
+
+		**Grabbing the previous element**
+
+		    myElement.previous();
+
+		**Grabbing the previous element that matches a selector**
+
+		    myElement.previous('.custom-sibling');
 
 	* Attributes
 		Often you'll need to retrieve some value from an attribute of an element.
 
 		In AlloyUI we've added some helper methods to make it a bit easier:
 
-		## attr
+		### attr
 		If you wish to get some attribute or property from an element, using `.attr(name)` will give you what you're looking for. This also removes the ambiguity between when you read the property and when to read the attribute.
-		*Getting the id of the element*: `myElement.attr('id')`
-		*Getting the checked state of an element*: `myElement.attr('checked')`
+
+		**Getting the id of the element**
+
+		    myElement.attr('id')
+
+		**Getting the checked state of an element**
+
+		    myElement.attr('checked')
 
 		It can also be used to set the attribute as well:
-		*Setting the id of the element*: `myElement.attr('id', 'test');`
-		*Setting the checked state of the element*: `myElement.attr('checked', true);`
-		*Setting multiple attributes at once*: `myElement.attr({ id: 'test', checked: true });`
 
-		## val
+		**Setting the id of the element**
+
+		    myElement.attr('id', 'test');
+
+		**Setting the checked state of the element**
+
+		    myElement.attr('checked', true);
+
+		**Setting multiple attributes at once**
+
+		    myElement.attr({ id: 'test', checked: true });
+
+		### val
 		We have also added helper method called `.val()` for getting and setting values on form elements.
-		*Getting the value of an input*: `myInput.val();`
-		*Setting the value of an input*: `myInput.val('custom value');`
+
+		**Getting the value of an input**
+
+		    myInput.val();
+
+		**Setting the value of an input**
+
+		    myInput.val('custom value');
 
 	* CSS
 		If you want to get or set styles of an element, it's easy to do with the `getStyle` and `setStyle` methods.
 
-		*Grabbing the background color of an element*: `myElement.getStyle('backgroundColor');`
-		*Grabbing the border of an element*: `myElement.getStyle('border');`
-		*Setting the background color of an element*: `myElement.setStyle('backgroundColor', '#f00');`
-		*Setting the border of an element*: `myElement.setStyle('border', '1px solid #000');`
+		**Grabbing the background color of an element**
 
-		*Setting multiple styles at once*: `myElement.setStyles({ backgroundColor: '#f00', border: '1px solid #000' });`
+		    myElement.getStyle('backgroundColor');
 
-		## height, width, outerHeight, innerHeight, outerWidth, innerWidth
+		**Grabbing the border of an element**
+
+		    myElement.getStyle('border');
+
+		**Setting the background color of an element**
+
+		    myElement.setStyle('backgroundColor', '#f00');
+
+		**Setting the border of an element**
+
+		    myElement.setStyle('border', '1px solid #000');
+
+		**Setting multiple styles at once**
+
+		    myElement.setStyles({ backgroundColor: '#f00', border: '1px solid #000' });
+
+		### height, width, outerHeight, innerHeight, outerWidth, innerWidth
 		We also have custom methods for grabbing or setting the different heights/widths of an element.
 
-		*Grabbing the height of an element*: `myElement.height();`
-		*Grabbing the width of an element*: `myElement.width();`
-		*Grabbing the innerHeight of an element*: `myElement.innerHeight();`
-		*Grabbing the outerHeight of an element*: `myElement.outerHeight();`
-		*Setting the height of an element*: `myElement.height(100);`
-		*Setting the width of an element*: `myElement.width(100);`
+		**Grabbing the height of an element**
 
-		## getMargin, getPadding, getBorderWidth
+		    myElement.height();
+
+		**Grabbing the width of an element**
+
+		    myElement.width();
+
+		**Grabbing the innerHeight of an element**
+
+		    myElement.innerHeight();
+
+		**Grabbing the outerHeight of an element**
+
+		    myElement.outerHeight();
+
+		**Setting the height of an element**
+
+		    myElement.height(100);
+
+		**Setting the width of an element**
+
+		    myElement.width(100);
+
+		### getMargin, getPadding, getBorderWidth
 		It's often common that you'll want some piece of the box model from multiple sides at once. For instance, often we'll need to calculate the margin for the right and left side. You _could_ do it with a lot of ugly code this way: `var sideMargins = parseInt(myElement.getStyle('marginLeft'), 10) + parseInt(myElement.getStyle('marginRight'), 10);` but this was a nightmare to constantly read *and* right.
 
 		So instead, with any of these methods, getMargin, getPadding, getBorderWidth, you can pass in a string specifying the sides you wish to calculate and it will return a number with those totaled together. The sides are passed in as t,r,b,l (standing for: top, right, bottom, left)
 
 		Some examples:
-		*Getting the horizontal padding of an element*: `myElement.getPadding('rl');`
-		*Getting the vertical margin of an element*: `myElement.getMargin('tb');`
-		*Getting three sides of the border width*: `myElement.getBorderWidth('tbl');`
+
+		**Getting the horizontal padding of an element**
+
+		    myElement.getPadding('rl');
+
+		**Getting the vertical margin of an element**
+
+		    myElement.getMargin('tb');
+
+		**Getting three sides of the border width**
+
+		    myElement.getBorderWidth('tbl');
 
 	* Manipulating elements
 		Another common task is to manipulate or modify elements.
 
-		*Appending a new element*: `myElement.append('<span>New text</span>');`
-		*Appending the current element to another element*: `myElement.appendTo('#anotherElement');`
-		*Grabbing the innerHTML of an element*: `myElement.html();`
-		*Setting the innerHTML of an element*: `myElement.html('<span>New HTML</span>');`
-		*Removing an element*: `myElement.remove();`
-		*Creating a new element*: `var newElement = A.Node.create('<div>New Element</div>');`
+		**Appending a new element**
+
+		    myElement.append('<span>New text</span>');
+
+		**Appending the current element to another element**
+
+		    myElement.appendTo('#anotherElement');
+
+		**Grabbing the innerHTML of an element**
+
+		    myElement.html();
+
+		**Setting the innerHTML of an element**
+
+		    myElement.html('<span>New HTML</span>');
+
+		**Removing an element**
+
+		    myElement.remove();
+
+		**Creating a new element**
+
+		    var newElement = A.Node.create('<div>New Element</div>');
 
 * Events and adding behavior
 	* Basic interactions
