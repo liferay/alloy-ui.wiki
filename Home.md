@@ -25,7 +25,7 @@ To be filled out:
 		* Not only booleans will evaluate to true or false.
 			Because of its loosely-typed nature, things such as `0`, an empty string `''` or `null` will evaluate to false and pretty much anything else (except `false` of course) will evaluate to true. This means if you do: `var foo = 'test'; if (foo) { alert('test'); }`, then `foo` will evaluate to true and you'll get an alert. On the other hand, if you did `var foo = ''; if (foo) { alert('test'); }` then you'd never get an alert at all.
 
-	* Note: Because AlloyUI is built on top of YUI3, many of the core concepts are inherited from YUI3 and apply equally to both. In fact, if you go to [[http://yuilibrary.com|yuilibrary.com]] any of the examples or code snippets you find there will also work in AlloyUI.
+	* Note: Because AlloyUI is built on top of YUI3, many of the core concepts are inherited from YUI3 and apply equally to both. In fact, if you go to [[yuilibrary.com|http://yuilibrary.com]] any of the examples or code snippets you find there will also work in AlloyUI.
 	* "use"-ing AlloyUI functionality
 		* One of the core concepts to YUI3 is the concept "using" modules. You can think of "using" a module as essentially requiring or importing a module, similar to other languages such as Python, Perl or Java.
 		Traditionally in JavaScript, this is done via script tags, where you reference the script you want to add to the page and then in some other JS file loaded after your requirements (or in a script block later in the page), you use the code you want to execute.
@@ -66,7 +66,7 @@ To be filled out:
 			1. If you have UI that shouldn't be interacted with before the JS is finished loading, provide either a graceful degradation, or some sort of indicator that loading is happening.
 			2. There is also the common downside to this approach where you have to know which modules you should "use" and what functionality they provide ahead of time. We try to minimize this pain a bit though, which we'll go into later on.
 	
-	So, let's jump into some common things you may want to do in JavaScript. If you're already familiar with a library like [[http://jquerhy.com|jQuery]], then you may find this Rosetta Stone helpful: http://deploy.alloyui.com/docs/ or you can keep reading.
+	So, let's jump into some common things you may want to do in JavaScript. If you're already familiar with a library like [[jQuery|http://jquery.com]], then you may find this Rosetta Stone helpful: http://deploy.alloyui.com/docs/ or you can keep reading.
 
 * Working with elements
 	One of the most common tasks in web development is grabbing an element and doing something with it.
