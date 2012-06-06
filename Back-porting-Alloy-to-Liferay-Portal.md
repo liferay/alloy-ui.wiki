@@ -8,13 +8,12 @@ Liferay Portal have **liferay-portal** and **liferay-portal-ee** repositories th
 
 ### Alloy versions to Liferay compatibility table
 
-* alloy-ui -> liferay-portal
-* alloy-ui/1.5.x -> liferay-portal/6.1.x
-* alloy-ui-ee/ee-1.5.x -> liferay-portal-ee/ee-6.1.x
-* alloy-ui-ee/ee-1.0.x -> liferay-portal-ee/ee-6.0.x
-
-
-
+Alloy Version | Liferay Version
+:------------: | :-------------:
+alloy-ui | liferay-portal
+alloy-ui/1.5.x | liferay-portal/6.1.x
+alloy-ui-ee/ee-1.5.x | liferay-portal-ee/ee-6.1.x
+alloy-ui-ee/ee-1.0.x | liferay-portal-ee/ee-6.0.xl
 
 ### Backporting `alloy-ui/1.5.x` into `liferay-portal/6.1.x`
 
