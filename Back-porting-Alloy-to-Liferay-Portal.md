@@ -71,7 +71,7 @@ alloy-ui-ee/ee-1.0.x | liferay-portal-ee/ee-6.0.xl
 
 #### Syncing `alloy-ui-ee/ee-1.5.x` branch
 
-* Access liferay-portal repository
+* Access alloy-ui-ee repository
 
 		cd alloy-ui-ee
 		
@@ -138,7 +138,7 @@ alloy-ui-ee/ee-1.0.x | liferay-portal-ee/ee-6.0.xl
 
 #### Syncing `alloy-ui-ee/ee-1.5.x` branch
 
-* Access liferay-portal repository
+* Access alloy-ui-ee repository
 
 		cd alloy-ui-ee
 		
