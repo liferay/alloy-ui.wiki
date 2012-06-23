@@ -60,9 +60,9 @@ alloy-ui-ee/ee-1.0.x | liferay-portal-ee/ee-6.0.xl
 		git add portal-web/third-party/alloy-1.5.0.zip
 		git commit -a -m "Updating Alloy to `1d20fc8`; LPS-XXX"
 		
-* Submit the pull request to `nathancavanaugh` or `eduardolundgren` under 6.1.x branch:
+* Submit the pull request to `natecavanaugh` or `eduardolundgren` under 6.1.x branch:
 
-		gitpr submit --reviewer=nathancavanaugh -b 6.1.x
+		gitpr submit --reviewer=natecavanaugh -b 6.1.x
 
 
 
@@ -127,9 +127,9 @@ alloy-ui-ee/ee-1.0.x | liferay-portal-ee/ee-6.0.xl
 		git add portal-web/third-party/alloy-1.5.0.zip
 		git commit -a -m "Updating Alloy to 1d20fc8; LPS-XXX"
 		
-* Submit the pull request to `nathancavanaugh` or `eduardolundgren` under 6.1.x branch:
+* Submit the pull request to `natecavanaugh` or `eduardolundgren` under 6.1.x branch:
 
-		gitpr submit --reviewer=nathancavanaugh -b ee-6.1.x
+		gitpr submit --reviewer=natecavanaugh -b ee-6.1.x
 		
 
 
@@ -194,9 +194,9 @@ alloy-ui-ee/ee-1.0.x | liferay-portal-ee/ee-6.0.xl
 		git add portal-web/third-party/alloy-1.5.0.zip
 		git commit -a -m "Updating Alloy to 1d20fc8; LPS-XXX"
 		
-* Submit the pull request to `nathancavanaugh` or `eduardolundgren` under 6.1.x branch:
+* Submit the pull request to `natecavanaugh` or `eduardolundgren` under 6.1.x branch:
 
-		gitpr submit --reviewer=nathancavanaugh -b ee-6.1.x
+		gitpr submit --reviewer=natecavanaugh -b ee-6.1.x
 
 
 
@@ -262,6 +262,6 @@ alloy-ui-ee/ee-1.0.x | liferay-portal-ee/ee-6.0.xl
 		git add portal-web/third-party/alloy-1.0.0.zip
 		git commit -a -m "Updating Alloy to 1d20fc8; LPS-XXX"
 		
-* Submit the pull request to `nathancavanaugh` or `eduardolundgren` under 6.1.x branch:
+* Submit the pull request to `natecavanaugh` or `eduardolundgren` under 6.1.x branch:
 
-		gitpr submit --reviewer=nathancavanaugh -b ee-6.0.x
+		gitpr submit --reviewer=natecavanaugh -b ee-6.0.x
