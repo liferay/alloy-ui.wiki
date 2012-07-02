@@ -13,7 +13,7 @@ Alloy Version | Liferay Version
 alloy-ui | liferay-portal
 alloy-ui/1.5.x | liferay-portal/6.1.x
 alloy-ui-ee/ee-1.5.x | liferay-portal-ee/ee-6.1.x
-alloy-ui-ee/ee-1.0.x | liferay-portal-ee/ee-6.0.xl
+alloy-ui-ee/ee-1.0.x | liferay-portal-ee/ee-6.0.x
 
 ### Backporting `alloy-ui/1.5.x` into `liferay-portal/6.1.x`
 
