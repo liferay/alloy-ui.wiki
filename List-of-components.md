@@ -1,4 +1,6 @@
-Here you can find the list of all AlloyUI components and our plans for each of them.
+Here you can find the list of all AlloyUI components.
+
+Since a lot of them are outdated you can see here what components are going to be deprecated in the future.
 
 <table>
 	<tbody>
