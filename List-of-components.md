@@ -7,377 +7,302 @@
 <tr>
     	    <td>aui-ace-editor</td>
         	<td>☠</td>
-        	<td>☠</td>
 	    </tr>
 		<tr>
     	    <td>aui-aria</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 		<tr>
     	    <td>aui-arraysort</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 		<tr>
     	    <td>aui-audio</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 		<tr>
     	    <td>aui-autocomplete</td>
         	<td>✔</td>
-        	<td>✔</td>
 	    </tr>
 		<tr>
     	    <td>aui-base</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 		<tr>
     	    <td>aui-button-item</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-calendar</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-carousel</td>
-        	<td>✔</td>
-        	<td>✔</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-char-counter</td>
-        	<td>★★</td>
-        	<td>★★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-chart</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-classnamemanager</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-color-picker</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-color-util</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-component</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-data-browser</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-data-set</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-datasource-control</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-datatable</td>
-        	<td>★★</td>
-        	<td>★★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-datatype</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-datepicker</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-datepicker-deprecated</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-debounce</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-delayed-task</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-diagram-builder</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-dialog</td>
         	<td>✔</td>
-        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-dialog-iframe</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-drawing</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-drawing-safari</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-drawing-svg</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-drawing-vml</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-editable</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-editor</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-event</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-form</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-form-builder</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-form-validator</td>
-        	<td>★★</td>
-        	<td>★★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-image-cropper</td>
-        	<td>★★</td>
-        	<td>★★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-image-viewer</td>
-        	<td>★★</td>
-        	<td>★★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-io</td>
-        	<td>✔</td>
-        	<td>✔</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-live-search</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-loading-mask</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-messaging</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-nested-list</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-node</td>
-        	<td>★★</td>
-        	<td>★★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-overlay</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-paginator</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-panel</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-parse-content</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-portal-layout</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-progressbar</td>
-        	<td>★★</td>
-        	<td>★★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-property-list</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-rating</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-resize</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-resize-iframe</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-scheduler</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-scroller</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-selector</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-simple-anim</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-skin-base</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-skin-classic</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-sortable</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-state-interaction</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-swf</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-tabs</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-task-manager</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-template</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-textboxlist</td>
         	<td>✔</td>
-        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-toggler</td>
-        	<td>★★</td>
-        	<td>★★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-toolbar</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-tooltip</td>
-        	<td>✔</td>
-        	<td>✔</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-tpl-snippets</td>
-        	<td>✘</td>
-        	<td>✘</td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-tree</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-video</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	    <tr>
     	    <td>aui-viewport</td>
-        	<td>★</td>
-        	<td>★</td>
+        	<td></td>
 	    </tr>
 	</tbody>
 </table>
