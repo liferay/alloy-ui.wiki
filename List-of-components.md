@@ -34,7 +34,7 @@
 	    </tr>
 	    <tr>
     	    <td>aui-calendar</td>
-        	<td></td>
+        	<td>✔</td>
 	    </tr>
 	    <tr>
     	    <td>aui-carousel</td>
