@@ -4,6 +4,6 @@ Leave yours too ;)
 
 ---
 
-> _"Alloy was one of the first professional quality solutions built on top of YUI 3, and as early adopters the folks at Alloy have been instrumental in helping define some of the core functionality which now makes up YUI."_ **- Satyen Desai, Principle Software Engineer, Yahoo!**
+> _"Alloy was one of the first professional quality solutions built on top of YUI3, and as early adopters the folks at Alloy have been instrumental in helping define some of the core functionality which now makes up YUI."_ **- Satyen Desai, Principle Software Engineer, Yahoo!**
 
 
