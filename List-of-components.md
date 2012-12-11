@@ -1,3 +1,5 @@
+Here you can find the list of all AlloyUI components and our plans for each of them.
+
 <table>
 	<tbody>
 	    <tr>
