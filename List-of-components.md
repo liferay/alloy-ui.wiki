@@ -6,7 +6,7 @@
 	    </tr>
 <tr>
     	    <td>aui-ace-editor</td>
-        	<td>☠</td>
+        	<td></td>
 	    </tr>
 		<tr>
     	    <td>aui-aria</td>
