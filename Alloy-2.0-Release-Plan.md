@@ -31,6 +31,10 @@
             <td>✔</td>
         </tr>
         <tr>
+            <td>Import wiki pages from http://github.com/liferay/alloy-ui to http://github.com/liferay/alloy-ui-ee repository</td>
+            <td>✔</td>
+        </tr>
+        <tr>
             <td>Copy http://github.com/liferay/alloy-ui 2.0.x into master</td>
             <td>★</td>
         </tr>
