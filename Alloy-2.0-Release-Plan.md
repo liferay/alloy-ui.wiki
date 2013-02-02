@@ -49,5 +49,13 @@
             </td>
             <td>★</td>
         </tr>
+        <tr>
+            <td>Create yogi alloy task to build and import YUI Docs</td>
+            <td>★</td>
+        </tr>
+        <tr>
+            <td>Create yogi alloy task to build and import Rosetta Stone</td>
+            <td>★</td>
+        </tr>
     </tbody>
 </table>
