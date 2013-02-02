@@ -67,9 +67,9 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-button-item</td>
-            <td>✘</td>
-            <td>✘</td>
-            <td>Use YUI's version instead.</td>
+            <td>✔</td>
+            <td>✔</td>
+            <td>Use YUI's version instead. Renamed to aui-button.</td>
             <td>✘</td>
         </tr>
         <tr>
