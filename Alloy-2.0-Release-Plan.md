@@ -20,11 +20,11 @@
         </tr>
         <tr>
             <td>Clean up http://github.com/liferay/alloy-ui 2.0.x branch</td>
-            <td>★</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td>Move http://github.com/eduardolundgren/alloy to http://github.com/liferay/alloy-ui 2.0.x</td>
-            <td>★</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td>Create http://github.com/liferay/alloy-ee repository</td>
