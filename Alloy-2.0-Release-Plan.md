@@ -27,11 +27,11 @@
             <td>✔</td>
         </tr>
         <tr>
-            <td>Create http://github.com/liferay/alloy-ee repository</td>
+            <td>Create http://github.com/liferay/alloy-ee</td>
             <td>✔</td>
         </tr>
         <tr>
-            <td>Import wiki pages from http://github.com/liferay/alloy-ui to http://github.com/liferay/alloy-ui-ee repository</td>
+            <td>Import wiki pages from http://github.com/liferay/alloy-ui to http://github.com/liferay/alloy-ui-ee</td>
             <td>★</td>
         </tr>
         <tr>
