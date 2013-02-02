@@ -42,7 +42,7 @@
             <td>
             Setup CDN with 2.0.0pr1 version following the fallback plan for the URL pattern:
             	<br>
-            	1. ★ http://cdn.alloyui.com/X.X.X/aui.js<br>
+            	1. ✔ http://cdn.alloyui.com/X.X.X/aui.js<br>
             	2. ✔ http://cdn.alloyui.com/X.X.X/aui/aui.js<br>
             	3. ✔ http://cdn.js.liferay.com/aui/X.X.X/aui/aui.js<br>
             	4. ✘ http://cdn.js.liferay.com/X.X.X/aui.js<br>
