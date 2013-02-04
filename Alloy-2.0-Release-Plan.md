@@ -15,6 +15,14 @@
             <td>✔</td>
         </tr>
         <tr>
+            <td>Move http://github.com/eduardolundgren/alloy-twitter-bootstrap  to http://github.com/liferay/alloy-twitter-bootstrap</td>
+            <td>★</td>
+        </tr>
+        <tr>
+            <td>Merge branch dev into master on http://github.com/liferay/alloy-twitter-bootstrap</td>
+            <td>★</td>
+        </tr>
+        <tr>
             <td>Create http://github.com/liferay/alloy-ui 2.0.x branch</td>
             <td>✔</td>
         </tr>
