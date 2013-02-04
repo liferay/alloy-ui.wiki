@@ -42,7 +42,7 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
-            <td>★</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td>aui-autocomplete</td>
@@ -84,14 +84,14 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td>✔</td>
             <td></td>
-            <td>★</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td>aui-char-counter</td>
             <td>✔</td>
             <td></td>
             <td></td>
-            <td>★</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td>aui-chart</td>
@@ -168,7 +168,7 @@ Here you can find the list of all AlloyUI components.
             <td>✘</td>
             <td>✘</td>
             <td></td>
-            <td>✔</td>
+            <td>✘</td>
         </tr>
         <tr>
             <td>aui-datepicker-deprecated</td>
@@ -287,14 +287,14 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td>✔</td>
             <td></td>
-            <td>★</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td>aui-image-viewer</td>
             <td>★</td>
             <td>★</td>
             <td></td>   
-            <td>✔</td>
+            <td>★</td>
         </tr>
         <tr>
             <td>aui-io-request</td>
@@ -329,14 +329,14 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>   
-            <td>★</td>
+            <td>✘</td>
         </tr>
         <tr>
             <td>aui-nested-list</td>
             <td>✔</td>
             <td></td>
             <td>Renamed to aui-sortable-list.</td>
-            <td>★</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td>aui-node</td>
@@ -385,7 +385,7 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td>✔</td>
             <td></td>
-            <td>★</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td>aui-property-list</td>
@@ -434,7 +434,7 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td>✔</td>
             <td></td>
-            <td>★</td>
+            <td>✘</td>
         </tr>
         <tr>
             <td>aui-selector</td>
@@ -525,7 +525,7 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td>✔</td>
             <td>Created a new one with the same name different API.</td>   
-            <td>✘</td>
+            <td>★</td>
         </tr>
         <tr>
             <td>aui-tooltip</td>
@@ -553,7 +553,7 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
-            <td>★</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td>aui-viewport</td>
