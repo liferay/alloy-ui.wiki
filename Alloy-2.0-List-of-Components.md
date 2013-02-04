@@ -42,7 +42,7 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
-            <td>✔</td>
+            <td>★</td>
         </tr>
         <tr>
             <td>aui-autocomplete</td>
@@ -70,7 +70,7 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td>✔</td>
             <td>Use YUI's version instead. Renamed to aui-button.</td>
-            <td>✘</td>
+            <td>★</td>
         </tr>
         <tr>
             <td>aui-calendar</td>
@@ -84,14 +84,14 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td>✔</td>
             <td></td>
-            <td>✔</td>
+            <td>★</td>
         </tr>
         <tr>
             <td>aui-char-counter</td>
             <td>✔</td>
             <td></td>
             <td></td>
-            <td>✔</td>
+            <td>★</td>
         </tr>
         <tr>
             <td>aui-chart</td>
@@ -154,7 +154,7 @@ Here you can find the list of all AlloyUI components.
             <td>★</td>
             <td>★</td>
             <td></td>
-            <td>✔</td>
+            <td>★</td>
         </tr>
         <tr>
             <td>aui-datatype</td>
