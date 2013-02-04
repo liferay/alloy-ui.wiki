@@ -522,9 +522,9 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-toolbar</td>
-            <td>✘</td>
-            <td>✘</td>
-            <td>Create a new one or get from YUI gallery.</td>   
+            <td>★</td>
+            <td>★</td>
+            <td>Created a new one with the same name different API.</td>   
             <td>✘</td>
         </tr>
         <tr>
