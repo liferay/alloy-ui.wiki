@@ -53,10 +53,10 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-autosize</td>
-            <td>✘</td>
-            <td>✘</td>
+            <td>★</td>
+            <td>★</td>
             <td></td>
-            <td>✘</td>
+            <td>★</td>
         </tr>
         <tr>
             <td>aui-base</td>
@@ -207,7 +207,7 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-dialog-iframe</td>
-            <td>✘</td>
+            <td>★</td>
             <td>✘</td>
             <td></td>
             <td>✘</td>
@@ -305,7 +305,7 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-io-plugin</td>
-            <td>✘</td>
+            <td>★</td>
             <td></td>
             <td></td>   
             <td>✘</td>
@@ -319,8 +319,8 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-loading-mask</td>
-            <td>✘</td>
-            <td>✘</td>
+            <td>★</td>
+            <td>★</td>
             <td></td>
             <td>✘</td>
         </tr>
@@ -410,10 +410,10 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-resize-iframe</td>
-            <td>✘</td>
+            <td>★</td>
             <td>✘</td>
             <td></td>
-            <td>✘</td>
+            <td>★</td>
         </tr>
         <tr>
             <td>aui-scheduler</td>
