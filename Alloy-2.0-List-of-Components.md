@@ -12,6 +12,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <th>Component</th>
             <th>JavaScript</th>
+            <th>Migrated to deprecated-branch</th>
             <th>CSS</th>
             <th>Description</th>
             <th>Website Demo/Tutorial</th>
@@ -21,11 +22,13 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✔</td>
         </tr>
         <tr>
             <td>aui-aria</td>
             <td>✔</td>
+            <td></td>
             <td></td>
             <td></td>
             <td>✘</td>
@@ -35,6 +38,7 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✘</td>
         </tr>
         <tr>
@@ -42,11 +46,13 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✔</td>
         </tr>
         <tr>
             <td>aui-autocomplete</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
@@ -54,6 +60,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-autosize</td>
             <td>★</td>
+            <td></td>
             <td>★</td>
             <td></td>
             <td>★</td>
@@ -63,11 +70,13 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-button-item</td>
             <td>✔</td>
+            <td></td>
             <td>✔</td>
             <td>Use YUI's version instead. Renamed to aui-button.</td>
             <td>★</td>
@@ -75,6 +84,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-calendar</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
@@ -82,6 +92,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-carousel</td>
             <td>✔</td>
+            <td></td>
             <td>✔</td>
             <td></td>
             <td>✔</td>
@@ -91,11 +102,13 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✔</td>
         </tr>
         <tr>
             <td>aui-chart</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
@@ -105,11 +118,13 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-color-picker</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td>Create a new one or get from YUI gallery.</td>
             <td>✘</td>
@@ -117,6 +132,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-color-util</td>
             <td>✘</td>
+            <td></td>
             <td></td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
@@ -126,11 +142,13 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-data-browser</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td></td>
             <td>✘</td>
@@ -140,6 +158,7 @@ Here you can find the list of all AlloyUI components.
             <td>✘</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✘</td>
         </tr>
         <tr>
@@ -147,11 +166,13 @@ Here you can find the list of all AlloyUI components.
             <td>✘</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-datatable</td>
             <td>★</td>
+            <td></td>
             <td>★</td>
             <td></td>
             <td>★</td>
@@ -161,11 +182,13 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-datepicker</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td></td>
             <td>✘</td>
@@ -173,6 +196,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-datepicker-deprecated</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
@@ -182,6 +206,7 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✘</td>
         </tr>
         <tr>
@@ -189,11 +214,13 @@ Here you can find the list of all AlloyUI components.
             <td>✘</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-diagram-builder</td>
             <td>★</td>
+            <td></td>
             <td>★</td>
             <td></td>
             <td>★</td>
@@ -201,6 +228,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-dialog</td>
             <td>✘</td>
+            <td></td>
             <td>★</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
@@ -208,6 +236,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-dialog-iframe</td>
             <td>★</td>
+            <td></td>
             <td>✘</td>
             <td></td>
             <td>✘</td>
@@ -216,12 +245,14 @@ Here you can find the list of all AlloyUI components.
             <td>aui-drawing</td>
             <td>✘</td>
             <td></td>
+            <td></td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-drawing-safari</td>
             <td>✘</td>
+            <td></td>
             <td></td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
@@ -230,6 +261,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-drawing-svg</td>
             <td>✘</td>
             <td></td>
+            <td></td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
         </tr>
@@ -237,12 +269,14 @@ Here you can find the list of all AlloyUI components.
             <td>aui-drawing-vml</td>
             <td>✘</td>
             <td></td>
+            <td></td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-editable</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td>Create a new one or get from YUI gallery.</td>
             <td>✘</td>
@@ -250,6 +284,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-editor</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td></td>
             <td>✘</td>
@@ -259,11 +294,13 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-form</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td></td>
             <td>✘</td>
@@ -271,6 +308,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-form-builder</td>
             <td>★</td>
+            <td></td>
             <td>★</td>
             <td></td>
             <td>★</td>
@@ -278,6 +316,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-form-validator</td>
             <td>✔</td>
+            <td></td>
             <td>✔</td>
             <td></td>
             <td>✔</td>
@@ -285,6 +324,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-image-cropper</td>
             <td>✔</td>
+            <td></td>
             <td>✔</td>
             <td></td>
             <td>✔</td>
@@ -292,6 +332,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-image-viewer</td>
             <td>★</td>
+            <td></td>
             <td>★</td>
             <td></td>   
             <td>★</td>
@@ -300,6 +341,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-io-request</td>
             <td>✔</td>
             <td></td>
+            <td></td>
             <td></td>   
             <td>✔</td>
         </tr>
@@ -307,12 +349,14 @@ Here you can find the list of all AlloyUI components.
             <td>aui-io-plugin</td>
             <td>★</td>
             <td></td>
+            <td></td>
             <td></td>   
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-live-search</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td></td>
             <td>✘</td>
@@ -320,6 +364,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-loading-mask</td>
             <td>★</td>
+            <td></td>
             <td>★</td>
             <td></td>
             <td>✘</td>
@@ -328,12 +373,14 @@ Here you can find the list of all AlloyUI components.
             <td>aui-messaging</td>
             <td>✔</td>
             <td></td>
+            <td></td>
             <td></td>   
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-nested-list</td>
             <td>✔</td>
+            <td></td>
             <td></td>
             <td>Renamed to aui-sortable-list.</td>
             <td>✔</td>
@@ -343,11 +390,13 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✔</td>
         </tr>
         <tr>
             <td>aui-overlay</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td></td>
             <td>✘</td>
@@ -355,6 +404,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-paginator</td>
             <td>✔</td>
+            <td></td>
             <td>✔</td>
             <td>Rewritten with the name aui-pagination.</td>
             <td>★</td>
@@ -362,6 +412,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-panel</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td></td>
             <td>✘</td>
@@ -370,12 +421,14 @@ Here you can find the list of all AlloyUI components.
             <td>aui-parse-content</td>
             <td>✘</td>
             <td></td>
+            <td></td>
             <td>Create a new one or get from YUI gallery.</td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-portal-layout</td>
             <td>✔</td>
+            <td></td>
             <td>✔</td>
             <td>Renamed to aui-sortable-layout.</td>
             <td>✔</td>
@@ -383,6 +436,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-progressbar</td>
             <td>✔</td>
+            <td></td>
             <td>✔</td>
             <td></td>
             <td>✔</td>
@@ -390,6 +444,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-property-list</td>
             <td>★</td>
+            <td></td>
             <td>★</td>
             <td></td>
             <td>★</td>
@@ -397,6 +452,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-rating</td>
             <td>✔</td>
+            <td></td>
             <td>✔</td>
             <td></td>
             <td>✔</td>
@@ -404,6 +460,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-resize</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
@@ -411,6 +468,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-resize-iframe</td>
             <td>★</td>
+            <td></td>
             <td>✘</td>
             <td></td>
             <td>★</td>
@@ -418,6 +476,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-scheduler</td>
             <td>✔</td>
+            <td></td>
             <td>✔</td>
             <td></td>
             <td>★</td>
@@ -425,6 +484,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-scroller</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td></td>
             <td>✘</td>
@@ -432,6 +492,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-search</td>
             <td>✔</td>
+            <td></td>
             <td>✔</td>
             <td></td>
             <td>✘</td>
@@ -441,11 +502,13 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-simple-anim</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
@@ -453,12 +516,14 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-skin-base</td>
             <td></td>
+            <td></td>
             <td>✘</td>
             <td>Use Alloy Twitter Bootstrap CSS.</td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-skin-classic</td>
+            <td></td>
             <td></td>
             <td>✘</td>
             <td>Use Alloy Twitter Bootstrap CSS.</td>
@@ -468,12 +533,14 @@ Here you can find the list of all AlloyUI components.
             <td>aui-sortable</td>
             <td>✘</td>
             <td></td>
+            <td></td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-state-interaction</td>
             <td>✘</td>
+            <td></td>
             <td></td>
             <td></td>
             <td>✘</td>
@@ -483,11 +550,13 @@ Here you can find the list of all AlloyUI components.
             <td>✘</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-tabs</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
@@ -495,6 +564,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-task-manager</td>
             <td>✔</td>
+            <td></td>
             <td></td>
             <td>Renamed to aui-timer.</td>
             <td>✘</td>
@@ -504,11 +574,13 @@ Here you can find the list of all AlloyUI components.
             <td>✘</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✘</td>
         </tr>
         <tr>
             <td>aui-textboxlist</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td></td>
             <td>✘</td>
@@ -516,6 +588,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-toggler</td>
             <td>✔</td>
+            <td></td>
             <td>✔</td>
             <td>Look at the css for collapse/expand bootstrap have. They animate direct on CSS, avoid using it for now.</td>
             <td>✔</td>
@@ -523,6 +596,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-toolbar</td>
             <td>✔</td>
+            <td></td>
             <td>✔</td>
             <td>Created a new one with the same name different API.</td>   
             <td>★</td>
@@ -530,6 +604,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-tooltip</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td>Create a new one or get from YUI gallery.</td>
             <td>✘</td>
@@ -537,6 +612,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-tpl-snippets</td>
             <td>✘</td>
+            <td></td>
             <td>✘</td>
             <td>Create a new one or get from YUI gallery.</td>   
             <td>✘</td>
@@ -544,6 +620,7 @@ Here you can find the list of all AlloyUI components.
         <tr>
             <td>aui-tree</td>
             <td>✔</td>
+            <td></td>
             <td>✔</td>
             <td></td>
             <td>✔</td>
@@ -553,11 +630,13 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td></td>
             <td></td>
+            <td></td>
             <td>✔</td>
         </tr>
         <tr>
             <td>aui-viewport</td>
             <td>✔</td>
+            <td></td>
             <td></td>
             <td></td>
             <td>✔</td>
