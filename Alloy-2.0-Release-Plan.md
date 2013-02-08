@@ -55,9 +55,9 @@
             	3. ✔ http://cdn.js.liferay.com/aui/X.X.X/aui/aui.js<br>
             	4. ✘ http://cdn.js.liferay.com/X.X.X/aui.js<br>
             	5. ✘ http://cdn.js.liferay.com/X.X.X/aui/aui.js<br>
-            	<b>1.7.0 is currently pushed, but 2.0.0 needs to be pushed</b>
+            	6. ✔ Push 2.0.0pr1 to CDN</b>
             </td>
-            <td>★</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td>Create yogi alloy task to build and import YUI Docs</td>
