@@ -417,8 +417,8 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-scheduler</td>
-            <td>★</td>
-            <td>★</td>
+            <td>✔</td>
+            <td>✔</td>
             <td></td>
             <td>★</td>
         </tr>
