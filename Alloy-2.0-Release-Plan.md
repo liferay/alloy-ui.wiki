@@ -16,11 +16,11 @@
         </tr>
         <tr>
             <td>Move http://github.com/eduardolundgren/alloy-twitter-bootstrap  to http://github.com/liferay/alloy-twitter-bootstrap</td>
-            <td>★</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td>Merge branch dev into master on http://github.com/liferay/alloy-twitter-bootstrap</td>
-            <td>★</td>
+            <td>✔</td>
         </tr>
         <tr>
             <td>Create http://github.com/liferay/alloy-ui 2.0.x branch</td>
@@ -66,6 +66,10 @@
         <tr>
             <td>Create yogi alloy task to build and import Rosetta Stone</td>
             <td>★</td>
+        </tr>
+        <tr>
+            <td>Create yogi alloy task to release Alloy</td>
+            <td>✔</td>
         </tr>
     </tbody>
 </table>
