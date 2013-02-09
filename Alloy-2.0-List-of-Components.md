@@ -443,8 +443,8 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-property-list</td>
-            <td>★</td>
-            <td>★</td>
+            <td>✔</td>
+            <td>✔</td>
             <td></td>
             <td></td>
             <td>★</td>
