@@ -229,7 +229,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-dialog</td>
             <td>✘</td>
             <td>✘</td>
-            <td>★</td>
+            <td>★ ✔</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
         </tr>
@@ -341,7 +341,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-io-request</td>
             <td>✔</td>
             <td></td>
-            <td></td>
+            <td>★ ✔</td>
             <td></td>
             <td>✔</td>
         </tr>
@@ -349,7 +349,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-io-plugin</td>
             <td>★</td>
             <td></td>
-            <td></td>
+            <td>★ ✔</td>
             <td></td>
             <td>✘</td>
         </tr>
@@ -365,7 +365,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-loading-mask</td>
             <td>★</td>
             <td>★</td>
-            <td>★</td>
+            <td>★ ✔</td>
             <td></td>
             <td>✘</td>
         </tr>
@@ -421,7 +421,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-parse-content</td>
             <td>✘</td>
             <td></td>
-            <td>★</td>
+            <td>★ ✔</td>
             <td>Create a new one or get from YUI gallery.</td>
             <td>✘</td>
         </tr>
