@@ -189,7 +189,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-datepicker</td>
             <td>✘</td>
             <td>✘</td>
-            <td>★</td>
+            <td>★ ✔</td>
             <td></td>
             <td>✘</td>
         </tr>
