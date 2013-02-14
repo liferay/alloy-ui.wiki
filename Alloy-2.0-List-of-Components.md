@@ -125,7 +125,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-color-picker</td>
             <td>✘</td>
             <td>✘</td>
-            <td>★</td>
+            <td>★ ✔</td>
             <td>Create a new one or get from YUI gallery.</td>
             <td>✘</td>
         </tr>
@@ -133,7 +133,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-color-util</td>
             <td>✘</td>
             <td></td>
-            <td>★</td>
+            <td>★ ✔</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
         </tr>
