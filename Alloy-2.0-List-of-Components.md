@@ -365,7 +365,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-loading-mask</td>
             <td>★</td>
             <td>★</td>
-            <td></td>
+            <td>★</td>
             <td></td>
             <td>✘</td>
         </tr>
