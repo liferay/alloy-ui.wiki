@@ -165,7 +165,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-datasource-control</td>
             <td>✘</td>
             <td></td>
-            <td>★</td>
+            <td>★ ✔</td>
             <td></td>
             <td>✘</td>
         </tr>
