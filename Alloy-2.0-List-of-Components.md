@@ -549,7 +549,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-swf</td>
             <td>✘</td>
             <td></td>
-            <td>★</td>
+            <td>★ ✔</td>
             <td></td>
             <td>✘</td>
         </tr>
