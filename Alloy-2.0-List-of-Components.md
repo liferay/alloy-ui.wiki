@@ -469,7 +469,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-resize</td>
             <td>✘</td>
             <td>✘</td>
-            <td>★</td>
+            <td>✔</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
         </tr>
@@ -477,7 +477,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-resize-iframe</td>
             <td>✘</td>
             <td>✘</td>
-            <td>★</td>
+            <td>✔</td>
             <td></td>
             <td>★</td>
         </tr>
