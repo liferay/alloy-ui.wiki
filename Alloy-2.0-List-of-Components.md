@@ -253,7 +253,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-drawing</td>
             <td>✘</td>
             <td></td>
-            <td>★</td>
+            <td>✔</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
         </tr>
@@ -261,7 +261,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-drawing-safari</td>
             <td>✘</td>
             <td></td>
-            <td>★</td>
+            <td>✔</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
         </tr>
@@ -269,7 +269,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-drawing-svg</td>
             <td>✘</td>
             <td></td>
-            <td>★</td>
+            <td>✔</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
         </tr>
@@ -277,7 +277,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-drawing-vml</td>
             <td>✘</td>
             <td></td>
-            <td>★</td>
+            <td>✔</td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
         </tr>
