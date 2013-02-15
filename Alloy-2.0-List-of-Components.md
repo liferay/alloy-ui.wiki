@@ -245,7 +245,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-dialog-iframe</td>
             <td>✘</td>
             <td>✘</td>
-            <td>★</td>
+            <td>✔</td>
             <td></td>
             <td>✘</td>
         </tr>
