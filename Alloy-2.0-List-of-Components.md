@@ -454,7 +454,7 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
             <td>✔</td>
             <td></td>
-            <td>Renamed to aui-datatable-property-list</td>
+            <td>Renamed to aui-datatable-property-list.</td>
             <td>★</td>
         </tr>
         <tr>
