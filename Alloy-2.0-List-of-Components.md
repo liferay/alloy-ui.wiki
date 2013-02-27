@@ -27,8 +27,8 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-ace-autocomplete</td>
-            <td>★</td>
-            <td>★</td>
+            <td>✔</td>
+            <td>✔</td>
             <td></td>
             <td></td>
             <td>★</td>
