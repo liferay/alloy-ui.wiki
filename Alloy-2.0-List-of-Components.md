@@ -563,10 +563,10 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-tabs</td>
-            <td>✘</td>
-            <td>✘</td>
+            <td>✔</td>
+            <td>✔</td>
             <td>★</td>
-            <td>Use YUI's version instead.</td>
+            <td>Use YUI's version instead. Renamed to aui-tabview.</td>
             <td>✘</td>
         </tr>
         <tr>
