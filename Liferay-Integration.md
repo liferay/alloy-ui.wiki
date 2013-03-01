@@ -1,4 +1,4 @@
-Common questions about AlloyUI + Liferay integration.
+Common questions about how AlloyUI is integrated with Liferay.
 
 ### Which is the version Liferay is using?
 
