@@ -1,4 +1,4 @@
-## What version of AlloyUI
+### Which is the version Liferay is using?
 
 <table>
     <tbody>
