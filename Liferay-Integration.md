@@ -1,0 +1,30 @@
+## What version of AlloyUI
+
+<table>
+    <tbody>
+        <tr>
+            <th>AlloyUI</th>
+            <th>Liferay</th>
+        </tr>
+        <tr>
+            <td>1.6.1</td>
+            <td>6.2.x (master)</td>
+        </tr>
+        <tr>
+            <td>1.6.0</td>
+            <td>6.2.x (master)</td>
+        </tr>
+        <tr>
+            <td>1.5.1</td>
+            <td>6.1ga2+</td>
+        </tr>
+        <tr>
+            <td>1.5.0</td>
+            <td>6.1ga1</td>
+        </tr>
+        <tr>
+            <td>1.0.3</td>
+            <td>6.0*</td>
+        </tr>
+    </tbody>
+</table>
