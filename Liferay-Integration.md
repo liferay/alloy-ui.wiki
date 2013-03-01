@@ -7,6 +7,14 @@
             <th>Liferay</th>
         </tr>
         <tr>
+            <td>2.0.x</td>
+            <td>none</td>
+        </tr>
+        <tr>
+            <td>1.7.0</td>
+            <td>none</td>
+        </tr>
+        <tr>
             <td>1.6.1</td>
             <td>6.2.x (master)</td>
         </tr>
