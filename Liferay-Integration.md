@@ -8,11 +8,11 @@
         </tr>
         <tr>
             <td>2.0.x</td>
-            <td>none</td>
+            <td>not using</td>
         </tr>
         <tr>
             <td>1.7.0</td>
-            <td>none</td>
+            <td>not using</td>
         </tr>
         <tr>
             <td>1.6.1</td>
