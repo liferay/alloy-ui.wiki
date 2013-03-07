@@ -339,10 +339,26 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-image-viewer</td>
-            <td>★</td>
-            <td>★</td>
+            <td>✔</td>
+            <td>✔</td>
             <td></td>
             <td></td>
+            <td>★</td>
+        </tr>
+        <tr>
+            <td>aui-image-viewer-gallery</td>
+            <td>✔</td>
+            <td>✔</td>
+            <td></td>
+            <td></td>
+            <td>★</td>
+        </tr>
+        <tr>
+            <td>aui-media-viewer-plugin</td>
+            <td>✔</td>
+            <td>✔</td>
+            <td></td>
+            <td>Renamed to aui-image-viewer-media.</td>
             <td>★</td>
         </tr>
         <tr>
