@@ -557,7 +557,7 @@ Here you can find the list of all AlloyUI components.
             <td>aui-sortable</td>
             <td>✘</td>
             <td></td>
-            <td>★</td>
+            <td></td>
             <td>Use YUI's version instead.</td>
             <td>✘</td>
         </tr>
