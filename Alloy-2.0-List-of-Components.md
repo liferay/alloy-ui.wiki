@@ -666,7 +666,7 @@ Here you can find the list of all AlloyUI components.
             <td>✔</td>
         </tr>
         <tr>
-            <td>aui-widget-button</td>
+            <td>aui-widget-buttons</td>
             <td>✔</td>
             <td></td>
             <td></td>
