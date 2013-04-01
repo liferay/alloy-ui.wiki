@@ -491,10 +491,10 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-resize-iframe</td>
-            <td>✘</td>
-            <td>✘</td>
             <td>✔</td>
-            <td></td>
+            <td>✔</td>
+            <td>✔</td>
+            <td>Renamed to aui-autosize-iframe.</td>
             <td>★</td>
         </tr>
         <tr>
