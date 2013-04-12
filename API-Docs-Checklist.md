@@ -5,9 +5,11 @@ Make sure that...
 **Wrong:**
 
 ```
+/*
 * Holds the page items as a NodeList. The list could be queried
 * from the DOM trough Widget HTML_PARSER or generated if
 * <a href="Paginator.html#config_total">total</a> attribute is specified.
+*/
 ```
 
 **Right:**
