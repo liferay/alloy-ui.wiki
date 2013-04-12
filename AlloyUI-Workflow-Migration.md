@@ -12,11 +12,11 @@ Here you can find a compatility table for all automated tasks.
     <tbody>
         <tr>
             <td><code>ant all</code></td>
-            <td>ya init</td>
+            <td><code>ya init</code></td>
         </tr>
         <tr>
             <td><code>ant build-aui</code></td>
-            <td>ya init</td>
+            <td><code>ya init</code></td>
         </tr>
         <tr>
             <td><code>ant build-gallery</code></td>
