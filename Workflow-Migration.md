@@ -13,7 +13,7 @@ Here you can find a compatility table for all automated tasks.
     </thead>
     <tbody>
         <tr>
-            <td>ant all</td>
+            <td><code>ant all</code></td>
             <td>ya init</td>
         </tr>
         <tr>
