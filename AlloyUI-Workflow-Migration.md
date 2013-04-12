@@ -17,6 +17,14 @@ Here you can find a compatility table for all automated tasks that you used to u
             <td><code>ya init</code></td>
         </tr>
         <tr>
+            <td><code>ant deploy</code></td>
+            <td><code>ya init</code></td>
+        </tr>
+        <tr>
+            <td><code>ant build-doc</code></td>
+            <td>No command available.</td>
+        </tr>
+        <tr>
             <td><code>ant build-aui</code></td>
             <td><code>ya init</code></td>
         </tr>
@@ -105,6 +113,10 @@ Here you can find a compatility table for all automated tasks that you used to u
             <td>No command available.</td>
         </tr>
         <tr>
+            <td><code>ant release</code></td>
+            <td><code>ya release</code></td>
+        </tr>
+        <tr>
             <td><code>ant release-full</code></td>
             <td>No command available.</td>
         </tr>
@@ -114,6 +126,10 @@ Here you can find a compatility table for all automated tasks that you used to u
         </tr>
         <tr>
             <td><code>ant version-aui</code></td>
+            <td>No command available.</td>
+        </tr>
+        <tr>
+            <td><code>ant remove-whitespace</code></td>
             <td>No command available.</td>
         </tr>
     </tbody>
