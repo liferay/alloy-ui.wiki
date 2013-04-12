@@ -86,11 +86,11 @@ Here you can find a compatility table for all automated tasks that you used to u
         </tr>
         <tr>
             <td><code>ant init-yui</code></td>
-            <td>ya init</td>
+            <td><code>ya init</code></td>
         </tr>
         <tr>
             <td><code>ant build-yui</code></td>
-            <td><code>ya build</code></td>
+            <td><code>ya init</code></td>
         </tr>
         <tr>
             <td><code>ant export-yui</code></td>
