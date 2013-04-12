@@ -2,7 +2,7 @@
 
 We used [Ant](http://ant.apache.org/) for a while, but as time goes by, faster build tools are made. So we're now moving to [Yogi Alloy](https://github.com/liferay/yogi-alloy), an extension of [Shifter](https://github.com/yui/shifter) and [Yogi](https://github.com/liferay/yogi-alloy), two awesome projects made by our friends at Yahoo!
 
-Here you can find a compatility table for all automated tasks that you used to use.
+Here you can find a compatility table for all automated tasks.
 
 <table>
     <thead>
@@ -17,16 +17,8 @@ Here you can find a compatility table for all automated tasks that you used to u
             <td><code>ya init</code></td>
         </tr>
         <tr>
-            <td><code>ant deploy</code></td>
-            <td><code>ya init</code></td>
-        </tr>
-        <tr>
-            <td><code>ant build-doc</code></td>
-            <td>No command available.</td>
-        </tr>
-        <tr>
             <td><code>ant build-aui</code></td>
-            <td><code>ya init</code></td>
+            <td><code>ya build</code></td>
         </tr>
         <tr>
             <td><code>ant build-gallery</code></td>
@@ -49,16 +41,12 @@ Here you can find a compatility table for all automated tasks that you used to u
             <td>No command available.</td>
         </tr>
         <tr>
-            <td><code>ant build-gallery-skins</code></td>
-            <td>No command available.</td>
-        </tr>
-        <tr>
             <td><code>ant build-components</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
             <td><code>ant build-modules</code></td>
-            <td>No command available.</td>
+            <td>You don't need to take of this anymore.</td>
         </tr>
         <tr>
             <td><code>ant export-gallery</code></td>
@@ -98,11 +86,11 @@ Here you can find a compatility table for all automated tasks that you used to u
         </tr>
         <tr>
             <td><code>ant init-yui</code></td>
-            <td>No command available.</td>
+            <td>ya init</td>
         </tr>
         <tr>
             <td><code>ant build-yui</code></td>
-            <td>No command available.</td>
+            <td><code>ya build</code></td>
         </tr>
         <tr>
             <td><code>ant export-yui</code></td>
@@ -118,18 +106,14 @@ Here you can find a compatility table for all automated tasks that you used to u
         </tr>
         <tr>
             <td><code>ant release-full</code></td>
-            <td>No command available.</td>
+            <td><code>ya release</code></td>
         </tr>
         <tr>
             <td><code>ant release-minimal</code></td>
-            <td>No command available.</td>
+            <td><code>ya release</code></td>
         </tr>
         <tr>
             <td><code>ant version-aui</code></td>
-            <td>No command available.</td>
-        </tr>
-        <tr>
-            <td><code>ant remove-whitespace</code></td>
             <td>No command available.</td>
         </tr>
     </tbody>
