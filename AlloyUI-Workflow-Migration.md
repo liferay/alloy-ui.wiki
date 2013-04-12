@@ -22,27 +22,27 @@ Here you can find a compatility table for all automated tasks that you used to u
         </tr>
         <tr>
             <td><code>ant build-gallery</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant build-gallery-templates</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant clean-gallery-templates</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant build-gallery-components</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant build-gallery-modules</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant build-components</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant build-modules</code></td>
@@ -50,39 +50,39 @@ Here you can find a compatility table for all automated tasks that you used to u
         </tr>
         <tr>
             <td><code>ant export-gallery</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant clean-module-src</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant create-module-list</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant build-skins-core</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant build-skins</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant clean-skin-src</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant generate-skin-src</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant clean</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant clean-release</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant init-yui</code></td>
@@ -94,11 +94,11 @@ Here you can find a compatility table for all automated tasks that you used to u
         </tr>
         <tr>
             <td><code>ant export-yui</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant copyright-yui</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant release</code></td>
@@ -114,7 +114,7 @@ Here you can find a compatility table for all automated tasks that you used to u
         </tr>
         <tr>
             <td><code>ant version-aui</code></td>
-            <td>No command available.</td>
+            <td>No longer required.</td>
         </tr>
     </tbody>
 </table>
