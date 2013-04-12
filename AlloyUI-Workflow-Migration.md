@@ -41,6 +41,10 @@ Here you can find a compatility table for all automated tasks that you used to u
             <td>No command available.</td>
         </tr>
         <tr>
+            <td><code>ant build-gallery-skins</code></td>
+            <td>No command available.</td>
+        </tr>
+        <tr>
             <td><code>ant build-components</code></td>
             <td>No command available.</td>
         </tr>
