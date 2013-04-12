@@ -1,18 +1,20 @@
-# Workflow Migration
+# AlloyUI Workflow Migration
 
-During 
+We used Ant for a while, but as time goes by, faster build tools are made. So we're now moving to Shifter and Yogi, two awesome projects made by our friends at Yahoo!
+
+Here you can find a compatility table for all automated tasks.
 
 <table>
     <thead>
         <tr>
-            <th>AlloyUI v1.5</th>
-            <th>AlloyUI v2.0</th>
+            <th>v1.5</th>
+            <th>v2.0</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td>`ant all`</td>
-            <td>`ya init`</td>
+            <td>ant all</td>
+            <td>ya init</td>
         </tr>
         <tr>
             <td>ant build-aui</td>
