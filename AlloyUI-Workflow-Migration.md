@@ -46,7 +46,7 @@ Here you can find a compatility table for all automated tasks that you used to u
         </tr>
         <tr>
             <td><code>ant build-modules</code></td>
-            <td>You don't need to take of this anymore.</td>
+            <td>No longer required.</td>
         </tr>
         <tr>
             <td><code>ant export-gallery</code></td>
