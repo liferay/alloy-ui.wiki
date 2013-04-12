@@ -4,6 +4,12 @@ We used Ant for a while, but as time goes by, faster build tools are made. So we
 
 Here you can find a compatility table for all automated tasks.
 
+# AlloyUI Workflow Migration
+
+We used Ant for a while, but as time goes by, faster build tools are made. So we're now moving to Shifter and Yogi, two awesome projects made by our friends at Yahoo!
+
+Here you can find a compatility table for all automated tasks.
+
 <table>
     <thead>
         <tr>
@@ -17,99 +23,99 @@ Here you can find a compatility table for all automated tasks.
             <td>ya init</td>
         </tr>
         <tr>
-            <td>ant build-aui</td>
+            <td><code>ant build-aui</code></td>
             <td>ya init</td>
         </tr>
         <tr>
-            <td>ant build-gallery</td>
+            <td><code>ant build-gallery</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant build-gallery-templates</td>
+            <td><code>ant build-gallery-templates</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant clean-gallery-templates</td>
+            <td><code>ant clean-gallery-templates</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant build-gallery-components</td>
+            <td><code>ant build-gallery-components</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant build-gallery-modules</td>
+            <td><code>ant build-gallery-modules</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant build-components</td>
+            <td><code>ant build-components</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant build-modules</td>
+            <td><code>ant build-modules</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant export-gallery</td>
+            <td><code>ant export-gallery</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant clean-module-src</td>
+            <td><code>ant clean-module-src</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant create-module-list</td>
+            <td><code>ant create-module-list</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant build-skins-core</td>
+            <td><code>ant build-skins-core</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant build-skins</td>
+            <td><code>ant build-skins</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant clean-skin-src</td>
+            <td><code>ant clean-skin-src</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant generate-skin-src</td>
+            <td><code>ant generate-skin-src</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant clean</td>
+            <td><code>ant clean</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant clean-release</td>
+            <td><code>ant clean-release</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant init-yui</td>
+            <td><code>ant init-yui</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant build-yui</td>
+            <td><code>ant build-yui</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant export-yui</td>
+            <td><code>ant export-yui</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant copyright-yui</td>
+            <td><code>ant copyright-yui</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant release-full</td>
+            <td><code>ant release-full</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant release-minimal</td>
+            <td><code>ant release-minimal</code></td>
             <td>No command available.</td>
         </tr>
         <tr>
-            <td>ant version-aui</td>
+            <td><code>ant version-aui</code></td>
             <td>No command available.</td>
         </tr>
     </tbody>
