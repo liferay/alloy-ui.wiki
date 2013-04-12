@@ -1,11 +1,3 @@
-# AlloyUI Workflow Migration
-
-We used Ant for a while, but as time goes by, faster build tools are made. So we're now moving to Shifter and Yogi, two awesome projects made by our friends at Yahoo!
-
-Here you can find a compatility table for all automated tasks.
-
-# AlloyUI Workflow Migration
-
 We used Ant for a while, but as time goes by, faster build tools are made. So we're now moving to Shifter and Yogi, two awesome projects made by our friends at Yahoo!
 
 Here you can find a compatility table for all automated tasks.
