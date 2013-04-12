@@ -62,11 +62,11 @@ Here you can find a compatility table for all automated tasks that you used to u
         </tr>
         <tr>
             <td><code>ant build-skins-core</code></td>
-            <td>No longer required.</td>
+            <td><code>ya build --css</code></td>
         </tr>
         <tr>
             <td><code>ant build-skins</code></td>
-            <td>No longer required.</td>
+            <td><code>ya build --css</code></td>
         </tr>
         <tr>
             <td><code>ant clean-skin-src</code></td>
