@@ -13,9 +13,11 @@ Make sure that...
 **Right:**
 
 ```
+/*
 * Holds the page items as a NodeList. The list could be queried
 * from the DOM trough Widget HTML_PARSER or generated if
 * <code>total</code> attribute is specified.
+*/
 ```
 
 * Every line ends with a dot;
