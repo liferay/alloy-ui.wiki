@@ -1,8 +1,8 @@
 Make sure that...
 
-* There's no `<a>` tag pointing to a broken url;
+* **There's no `<a>` tag pointing to a broken url;**
 
-**Wrong:**
+*Wrong:*
 
 ```
 /*
@@ -12,7 +12,7 @@ Make sure that...
 */
 ```
 
-**Right:**
+*Right:*
 
 ```
 /*
