@@ -14,7 +14,7 @@ Here you can find a compatility table for all automated tasks that you used to u
     <tbody>
         <tr>
             <td><code>ant all</code></td>
-            <td><code>ya init</code></td>
+            <td><code>ya build</code></td>
         </tr>
         <tr>
             <td><code>ant build-aui</code></td>
