@@ -1,5 +1,3 @@
-# AlloyUI Workflow Migration
-
 We used [Ant](http://ant.apache.org/) for a while, but as time goes by, faster build tools are made. So we're now moving to [Yogi Alloy](https://github.com/liferay/yogi-alloy), an extension of [Shifter](https://github.com/yui/shifter) and [Yogi](https://github.com/liferay/yogi-alloy), two awesome projects made by our friends at Yahoo!
 
 Here you can find a compatility table for all automated tasks that you used to use.
