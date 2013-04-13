@@ -68,7 +68,7 @@ When you are writing source code documentation, make sure that...
 	 */
 	```
 
-* **4) Every piece of code is wrapped into a `<code>` tag;**
+* **4) Every piece of code needs to wrapped into a `<code>` tag;**
 
 	*Wrong:*
 
