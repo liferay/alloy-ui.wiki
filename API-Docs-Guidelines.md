@@ -67,3 +67,5 @@ When you are writing source code documentation, make sure that...
 	 * @type Function
 	 */
 	```
+
+And remember you just need to follow a pattern :)
