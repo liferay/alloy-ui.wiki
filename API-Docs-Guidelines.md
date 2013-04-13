@@ -1,6 +1,6 @@
 When you are writing source code documentation, make sure that...
 
-* **Methods are described using simple present tense;**
+* **1) Methods are described using simple present tense;**
 
 	*Wrong:*
 	
@@ -22,7 +22,7 @@ When you are writing source code documentation, make sure that...
 	 */
 	```
 
-* **There's no `<a>` tag pointing to a broken url;**
+* **2) There's no `<a>` tag pointing to a broken url;**
 
 	*Wrong:*
 
@@ -44,7 +44,7 @@ When you are writing source code documentation, make sure that...
 	 */
 	```
 
-* **Every description ends with a dot;**
+* **3) Every description ends with a dot;**
 
 	*Wrong:*
 
