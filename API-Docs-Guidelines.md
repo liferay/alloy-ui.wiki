@@ -1,5 +1,27 @@
 When you are writing source code documentation, make sure that...
 
+* **Methods are described using simple present tense;**
+
+	*Wrong:*
+	
+	```
+	/**
+	 * Go to the next index.
+	 *
+	 * @method next
+	 */
+	```
+	
+	*Right:*
+	
+	```
+	/**
+	 * Goes to the next index.
+	 *
+	 * @method next
+	 */
+	```
+
 * **There's no `<a>` tag pointing to a broken url;**
 
 	*Wrong:*
@@ -43,27 +65,5 @@ When you are writing source code documentation, make sure that...
 	 *
 	 * @attribute formatter
 	 * @type Function
-	 */
-	```
-
-* **Methods are described using simple present tense;**
-
-	*Wrong:*
-	
-	```
-	/**
-	 * Go to the next index.
-	 *
-	 * @method next
-	 */
-	```
-	
-	*Right:*
-	
-	```
-	/**
-	 * Goes to the next index.
-	 *
-	 * @method next
 	 */
 	```
