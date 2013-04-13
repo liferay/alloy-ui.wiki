@@ -68,4 +68,30 @@ When you are writing source code documentation, make sure that...
 	 */
 	```
 
+* **4) Every piece of code is wrapped into a `<code>` tag;**
+
+	*Wrong:*
+
+	```
+	/**
+	 * Sets the activeIndex attribute to the previous index.
+	 *
+	 * @method _updateIndexPrev
+	 * @param options
+	 * @protected
+	 */
+	```
+
+	*Right:*
+
+	```
+	/**
+	 * Sets the <code>activeIndex</code> attribute to the previous index.
+	 *
+	 * @method _updateIndexPrev
+	 * @param options
+	 * @protected
+	 */
+	```
+
 And remember you just need to follow a pattern :)
