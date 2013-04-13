@@ -1,26 +1,69 @@
-Make sure that...
+When you are writing source code documentation, make sure that...
 
 * **There's no `<a>` tag pointing to a broken url;**
 
-*Wrong:*
+	*Wrong:*
 
-```
-/*
-* Holds the page items as a NodeList. The list could be queried
-* from the DOM trough Widget HTML_PARSER or generated if
-* <a href="Paginator.html#config_total">total</a> attribute is specified.
-*/
-```
+	```
+	/**
+	 * Holds the page items as a NodeList. The list could be queried
+	 * from the DOM trough Widget HTML_PARSER or generated if
+	 * <a href="Paginator.html#config_total">total</a> attribute is specified.
+	 */
+	```
 
-*Right:*
+	*Right:*
 
-```
-/*
-* Holds the page items as a NodeList. The list could be queried
-* from the DOM trough Widget HTML_PARSER or generated if
-* <code>total</code> attribute is specified.
-*/
-```
+	```
+	/**
+	 * Holds the page items as a NodeList. The list could be queried
+	 * from the DOM trough Widget HTML_PARSER or generated if
+	 * <code>total</code> attribute is specified.
+	 */
+	```
 
-* Every line ends with a dot;
-* Methods are described using simple present tense, e.g.
+* **Every description ends with a dot;**
+
+	*Wrong:*
+
+	```
+	/**
+	 * A formatter function to format each pagination item
+	 *
+	 * @attribute formatter
+	 * @type Function
+	 */
+	```
+	
+	*Right:*
+
+	```
+	/**
+	 * A formatter function to format each pagination item.
+	 *
+	 * @attribute formatter
+	 * @type Function
+	 */
+	```
+
+* **Methods are described using simple present tense;**
+
+	*Wrong:*
+	
+	```
+	/**
+	 * Go to the next index.
+	 *
+	 * @method next
+	 */
+	```
+	
+	*Right:*
+	
+	```
+	/**
+	 * Goes to the next index.
+	 *
+	 * @method next
+	 */
+	```
