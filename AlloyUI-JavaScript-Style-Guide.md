@@ -40,6 +40,8 @@ var bar = "";
 
 ## Whitespaces
 
+Add spaces between operators, for example: `===`, `>`, `*`.
+
 ```
 // Good
 if (x > 10) {
