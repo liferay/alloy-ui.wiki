@@ -25,19 +25,21 @@ var color = '#D96666';
 Avoid inline loops. Every loop with single or multiple statements should use **braces** <sup>{}</sup>.
 
 ```javascript
+// Right
 for (initialization; condition; expression) {
     statements
 }
+
+// Wrong
+for (initialization; condition; expression) statement;
 ```
 
 ```javascript
+// Right
 while (condition) {
     statements
 }
-```
 
-```javascript
-do {
-    statements
-} while (condition);
+// Wrong
+while (condition) statement;
 ```
