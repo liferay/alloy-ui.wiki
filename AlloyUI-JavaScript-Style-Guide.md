@@ -89,11 +89,9 @@ All variables should be declared before used. Avoid multiple var statements.
 ```
 // Good
 var foo = "",
-    bar = "",
-    quux;
+    bar = "";
 
 // Bad
 var foo = "";
 var bar = "";
-var qux;
 ```
