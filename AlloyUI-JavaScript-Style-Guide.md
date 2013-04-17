@@ -4,7 +4,7 @@ All code in any code-base should look like a single person typed it, no matter h
 
 ## Indentation
 
-The unit of indentation is **four spaces**.
+The unit of indentation is **four spaces**. Never mix spaces and tabs.
 
 ```javascript
 // Right
