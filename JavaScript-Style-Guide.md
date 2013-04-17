@@ -22,6 +22,8 @@ var color = '#D96666';
 
 ## Loops
 
+Loops with multiple statements use **braces** <sup>{}</sup>, while loops with a single statement do not.
+
 ```
 for (initialization; condition; expression) {
     statements
@@ -39,5 +41,3 @@ do {
 	statements
 } while (condition);
 ```
-
-Loops with multiple statements use **braces** <sup>{}</sup>, while loops with a single statement do not.
