@@ -16,7 +16,7 @@ See [YUIDoc's comment syntax](http://yui.github.io/yuidoc/syntax/index.html). Yo
 
 ### Hexidecimal colors are written uppercase.
 
-```
+```javascript
 var color = '#D96666';
 ```
 
@@ -24,20 +24,20 @@ var color = '#D96666';
 
 Loops with multiple statements use **braces** <sup>{}</sup>, while loops with a single statement do not.
 
-```
+```javascript
 for (initialization; condition; expression) {
     statements
 }
 ```
 
-```
+```javascript
 while (condition) {
-	statements
+    statements
 }
 ```
 
-```
+```javascript
 do {
-	statements
+    statements
 } while (condition);
 ```
