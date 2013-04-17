@@ -44,24 +44,26 @@ Add spaces between operators, for example: `===`, `>`, `*`.
 
 ```
 // Good
-if (x > 10) {
-    // statements
-}
-
-// Bad
-if ( x>10 ) {
-    // statements
-}
-```
-
-```
-// Good
 for (i = 0; i < 100; i++) {
     // statements
 }
 
 // Bad
 for(i=0;i<100;i++) {
+    // statements
+}
+```
+
+No need for extra spaces on parentheses<sup>()</sup>.
+
+```
+// Good
+if (x > 10) {
+    // statements
+}
+
+// Bad
+if ( x > 10 ) {
     // statements
 }
 ```
