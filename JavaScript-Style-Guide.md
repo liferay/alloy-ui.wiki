@@ -22,7 +22,7 @@ var color = '#D96666';
 
 ## Loops
 
-Loops with multiple statements use **braces** <sup>{}</sup>, while loops with a single statement do not.
+Avoid inline loops. Every loop with single or multiple statements should use **braces** <sup>{}</sup>.
 
 ```javascript
 for (initialization; condition; expression) {
