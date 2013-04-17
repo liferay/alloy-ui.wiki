@@ -45,12 +45,12 @@ Add spaces between operators, for example: `===`, `>`, `*`.
 ```
 // Good
 for (i = 0; i < 100; i++) {
-    // statements
+    statements
 }
 
 // Bad
 for(i=0;i<100;i++) {
-    // statements
+    statements
 }
 ```
 
