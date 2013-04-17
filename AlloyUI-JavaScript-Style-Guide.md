@@ -72,7 +72,7 @@ color = '#d96ab6';
 
 ## New lines
 
-Parentheses<sup>()</sup>, and commas<sup>,</sup> are not followed by new lines or indented children. On the other hand, curly brackets<sup>{}</sup> are followed by indented children on new lines.
+Parentheses<sup>()</sup>, and commas<sup>,</sup> are not followed by new lines or indented children.
 
 ```javascript
 // Good
@@ -87,6 +87,25 @@ YUI().use(
         statements
     }
 );
+```
+
+On the other hand, curly brackets<sup>{}</sup> are followed by indented children on new lines.
+
+```javascript
+// Good
+if (condition) {
+    statements
+}
+else {
+    statements
+}
+
+// Bad
+if (condition) {
+    statements
+} else {
+    statements
+}
 ```
 
 ## Whitespace
