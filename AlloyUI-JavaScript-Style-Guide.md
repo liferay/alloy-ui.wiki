@@ -72,7 +72,7 @@ color = '#d96ab6';
 
 ## New lines
 
-Parentheses<sup>()</sup>, and commas<sup>,</sup> are not followed by new lines or indented children.
+Parentheses<sup>()</sup> and commas<sup>,</sup> are not followed by new lines or indented children.
 
 ```javascript
 // Good
