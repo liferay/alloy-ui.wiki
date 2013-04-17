@@ -16,6 +16,8 @@ while (condition) {
 while (condition) {
   statements
 }
+```
+
 Make sure to install [Editor Config's](http://editorconfig.org/) plugin on your code editor and you'll be all set.
 
 ## Comments
