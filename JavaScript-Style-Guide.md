@@ -71,3 +71,11 @@ else statement;
 ## Strings
 
 Prefer single quotes<sup>'</sup> over double quotes<sup>"</sup>.
+
+```javascript
+// Right
+var string = '<li>Lorem Ipsum</li>';
+
+// Wrong
+var string = "<li>Lorem Ipsum</li>";
+```
