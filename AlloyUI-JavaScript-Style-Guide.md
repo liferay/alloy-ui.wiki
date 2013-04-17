@@ -28,19 +28,19 @@ See [YUIDoc's comment syntax](http://yui.github.io/yuidoc/syntax/index.html). Yo
 
 All variables should be declared **before** used. Avoid multiple var statements.
 
-```
+```javascript
 // Good
-var foo = "",
-    bar = "";
+var foo = '',
+    bar = '';
 
 // Bad
-var foo = "";
-var bar = "";
+var foo = '';
+var bar = '';
 ```
 
 Constants are written **uppercase**.
 
-```
+```javascript
 // Good
 var FOO = 'foo';
 
@@ -74,7 +74,7 @@ color = '#d96ab6';
 
 Add spaces between **operators** (`=`, `>`, `*`, etc).
 
-```
+```javascript
 // Good
 for (i = 0; i < 10; i++) {
     statements
@@ -88,7 +88,7 @@ for (i=0;i<10;i++) {
 
 Add spaces **outside** parentheses<sup>()</sup> but avoid it inside.
 
-```
+```javascript
 // Good
 if (x > 10) {
     statements
