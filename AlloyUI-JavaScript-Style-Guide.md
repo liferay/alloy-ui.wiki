@@ -24,6 +24,20 @@ Make sure to install [Editor Config's](http://editorconfig.org/) plugin on your 
 
 See [YUIDoc's comment syntax](http://yui.github.io/yuidoc/syntax/index.html). You could also check our [API Docs Guideline](https://github.com/liferay/alloy-ui/wiki/API-Docs-Guidelines).
 
+## Variables
+
+All variables should be declared **before** used. Avoid multiple var statements.
+
+```
+// Good
+var foo = "",
+    bar = "";
+
+// Bad
+var foo = "";
+var bar = "";
+```
+
 ## Strings
 
 Prefer **single quotes**<sup>'</sup> over double quotes<sup>"</sup>.
@@ -44,20 +58,6 @@ color = '#D96AB6';
 
 // Bad
 color = '#d96ab6';
-```
-
-## Variables
-
-All variables should be declared **before** used. Avoid multiple var statements.
-
-```
-// Good
-var foo = "",
-    bar = "";
-
-// Bad
-var foo = "";
-var bar = "";
 ```
 
 ## Conditionals
