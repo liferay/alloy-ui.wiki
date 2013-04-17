@@ -4,7 +4,7 @@ All code in any code-base should look like a single person typed it, no matter h
 
 ## Indentation
 
-The unit of indentation is four spaces. 
+The unit of indentation is **four spaces**.
 
 Make sure to install [Editor Config's](http://editorconfig.org/) plugin on your code editor and you'll be all set.
 
@@ -60,7 +60,7 @@ string = '<p>Lorem Ipsum</p>';
 string = "<p>Lorem Ipsum</p>";
 ```
 
-Hexidecimal colors are written uppercase.
+Hexidecimal colors are written **uppercase**.
 
 ```javascript
 // Right
