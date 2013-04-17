@@ -4,7 +4,7 @@ All code in any code-base should look like a single person typed it, no matter h
 
 ## Linting
 
-Use [JSHint](http://www.jshint.com/) to detect errors and potential problems. Try it by running [Yogi Alloy](http://github.com/liferay/yogi-alloy)'s build task: `ya build`.
+Use [JSHint](http://www.jshint.com/) to detect errors and potential problems. Linting is already included into [Yogi Alloy](http://github.com/liferay/yogi-alloy)'s build task.
 
 The options for JSHint are stored in a `.jshintrc` file.
 
