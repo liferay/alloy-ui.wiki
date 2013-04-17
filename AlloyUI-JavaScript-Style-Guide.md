@@ -49,12 +49,12 @@ for (i = 0; i < 10; i++) {
 }
 
 // Bad
-for(i=0;i<10;i++) {
+for (i=0;i<10;i++) {
     statements
 }
 ```
 
-No need for extra spaces on parentheses<sup>()</sup>.
+Add spaces outside parentheses<sup>()</sup> but avoid it inside parentheses<sup>()</sup>.
 
 ```
 // Good
@@ -63,7 +63,7 @@ if (x > 10) {
 }
 
 // Bad
-if ( x > 10 ) {
+if( x > 10 ){
     // statements
 }
 ```
