@@ -26,16 +26,6 @@ for (initialization; condition; expression) {
 for (initialization; condition; expression) statement;
 ```
 
-```javascript
-// Right
-while (condition) {
-    statements
-}
-
-// Wrong
-while (condition) statement;
-```
-
 ## Conditionals
 
 Avoid inline conditionals. Every conditional (with single or multiple statements) should use **braces** <sup>{}</sup>.
