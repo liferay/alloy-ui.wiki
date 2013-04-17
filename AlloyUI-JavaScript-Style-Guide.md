@@ -40,7 +40,7 @@ var bar = "";
 
 ## Whitespaces
 
-Add spaces between operators, for example: `===`, `>`, `*`.
+Add spaces between operators (`===`, `>`, `*`, etc).
 
 ```
 // Good
