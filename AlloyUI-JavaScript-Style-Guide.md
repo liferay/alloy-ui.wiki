@@ -38,6 +38,16 @@ var foo = "";
 var bar = "";
 ```
 
+Constants are written **uppercase**.
+
+```
+// Good
+var FOO = 'foo';
+
+// Bad
+var foo = 'foo';
+```
+
 ## Strings
 
 Prefer **single quotes**<sup>'</sup> over double quotes<sup>"</sup>.
