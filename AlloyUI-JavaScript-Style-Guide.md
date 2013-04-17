@@ -1,6 +1,6 @@
 # JavaScript Style Guide
 
-> All code in any code-base should look like a single person typed it, no matter how many people contributed. - idiomatic.js
+All code in any code-base should look like a single person typed it, no matter how many people contributed.
 
 ## Indentation
 
@@ -72,7 +72,22 @@ color = '#d96ab6';
 
 ## Spacing
 
-Parentheses<sup>()</sup>, brackets, and all other commas are not followed by new lines or indented children.
+Parentheses<sup>()</sup>, curly brackets<sup>{}</sup>, and all other commas<sup>,</sup> are not followed by new lines or indented children.
+
+```javascript
+// Good
+YUI().use('aui-module', function (Y) {
+    statements
+});
+
+// Bad
+YUI().use(
+    'aui-module',
+    function (Y) {
+        statements
+    }
+);
+```
 
 Add whitespaces between **operators** (`=`, `>`, `*`, etc).
 
