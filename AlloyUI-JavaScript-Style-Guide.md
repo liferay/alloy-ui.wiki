@@ -84,7 +84,7 @@ color = '#d96ab6';
 
 ## Variables
 
-All variables should be declared before used. Avoid multiple var statements.
+All variables should be declared **before** used. Avoid multiple var statements.
 
 ```
 // Good
