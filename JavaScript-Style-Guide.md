@@ -6,6 +6,16 @@ All code in any code-base should look like a single person typed it, no matter h
 
 The unit of indentation is **four spaces**.
 
+```javascript
+// Right
+while (condition) {
+    statements
+}
+
+// Wrong
+while (condition) {
+  statements
+}
 Make sure to install [Editor Config's](http://editorconfig.org/) plugin on your code editor and you'll be all set.
 
 ## Comments
