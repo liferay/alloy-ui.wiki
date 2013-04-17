@@ -24,7 +24,7 @@ var color = '#D96666';
 
 ## Loops
 
-Avoid inline loops. Every loop with single or multiple statements should use **braces** <sup>{}</sup>.
+Avoid inline loops. Every loop (with single or multiple statements) should use **braces** <sup>{}</sup>.
 
 ```javascript
 // Right
@@ -48,7 +48,7 @@ while (condition) statement;
 
 ## Conditionals
 
-Avoid inline conditionals. Every conditionals with single or multiple statements should use **braces** <sup>{}</sup>.
+Avoid inline conditionals. Every conditional (with single or multiple statements) should use **braces** <sup>{}</sup>.
 
 ```javascript
 // Right
