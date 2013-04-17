@@ -38,6 +38,28 @@ var foo = "";
 var bar = "";
 ```
 
+## Strings
+
+Prefer **single quotes**<sup>'</sup> over double quotes<sup>"</sup>.
+
+```javascript
+// Good
+string = '<p class="foo">Lorem Ipsum</p>';
+
+// Bad
+string = "<p class='foo'>Lorem Ipsum</p>";
+```
+
+Hexidecimal colors are written **uppercase**.
+
+```javascript
+// Good
+color = '#D96AB6';
+
+// Bad
+color = '#d96ab6';
+```
+
 ## Whitespaces
 
 Add spaces between **operators** (`=`, `>`, `*`, etc).
@@ -66,28 +88,6 @@ if (x > 10) {
 if( x > 10 ){
     statements
 }
-```
-
-## Strings
-
-Prefer **single quotes**<sup>'</sup> over double quotes<sup>"</sup>.
-
-```javascript
-// Good
-string = '<p class="foo">Lorem Ipsum</p>';
-
-// Bad
-string = "<p class='foo'>Lorem Ipsum</p>";
-```
-
-Hexidecimal colors are written **uppercase**.
-
-```javascript
-// Good
-color = '#D96AB6';
-
-// Bad
-color = '#d96ab6';
 ```
 
 ## Conditionals
