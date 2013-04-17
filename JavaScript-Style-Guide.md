@@ -67,3 +67,7 @@ if (condition) statement;
 else if (condition) statement;
 else statement;
 ```
+
+## Strings
+
+Prefer single quotes<sup>'</sup> over double quotes<sup>"</sup>.
