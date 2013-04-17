@@ -46,7 +46,8 @@ while (condition) statement;
 
 ## Conditionals
 
-```
+```javascript
+// Right
 if (condition) {
     statements
 } 
@@ -56,4 +57,9 @@ else if (condition) {
 else {
     statements
 }
+
+// Wrong
+if (condition) statement;
+else if (condition) statement;
+else statement;
 ```
