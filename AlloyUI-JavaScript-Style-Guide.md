@@ -7,12 +7,12 @@ All code in any code-base should look like a single person typed it, no matter h
 The unit of indentation is **four spaces**. Never mix spaces and tabs.
 
 ```javascript
-// Right
+// Good
 while (condition) {
     statements
 }
 
-// Wrong
+// Bad
 while (condition) {
   statements
 }
@@ -29,12 +29,12 @@ See [YUIDoc's comment syntax](http://yui.github.io/yuidoc/syntax/index.html). Yo
 Avoid inline loops. Every loop (with single or multiple statements) should use **braces** <sup>{}</sup>.
 
 ```javascript
-// Right
+// Good
 for (initialization; condition; expression) {
     statements
 }
 
-// Wrong
+// Bad
 for (initialization; condition; expression) statement;
 ```
 
@@ -43,7 +43,7 @@ for (initialization; condition; expression) statement;
 Avoid inline conditionals. Every conditional (with single or multiple statements) should use **braces** <sup>{}</sup>.
 
 ```javascript
-// Right
+// Good
 if (condition) {
     statements
 } 
@@ -54,7 +54,7 @@ else {
     statements
 }
 
-// Wrong
+// Bad
 if (condition) statement;
 else if (condition) statement;
 else statement;
@@ -65,19 +65,35 @@ else statement;
 Prefer **single quotes**<sup>'</sup> over double quotes<sup>"</sup>.
 
 ```javascript
-// Right
+// Good
 string = '<p>Lorem Ipsum</p>';
 
-// Wrong
+// Bad
 string = "<p>Lorem Ipsum</p>";
 ```
 
 Hexidecimal colors are written **uppercase**.
 
 ```javascript
-// Right
+// Good
 color = '#D96AB6';
 
-// Wrong
+// Bad
 color = '#d96ab6';
+```
+
+## Variables
+
+All variables should be declared before used. Avoid multiple var statements.
+
+```
+// Good
+var foo = "",
+    bar = "",
+    quux;
+
+// Bad
+var foo = "";
+var bar = "";
+var qux;
 ```
