@@ -38,6 +38,31 @@ var foo = "";
 var bar = "";
 ```
 
+## Whitespaces
+
+```
+// Good
+if (x > 10) {
+    // statements
+}
+
+// Bad
+if ( x>10 ) {
+    // statements
+}
+
+```
+// Good
+for (i = 0; i < 100; i++) {
+    // statements
+}
+
+// Bad
+for(i=0;i<100;i++) {
+    // statements
+}
+```
+
 ## Strings
 
 Prefer **single quotes**<sup>'</sup> over double quotes<sup>"</sup>.
@@ -95,3 +120,5 @@ for (initialization; condition; expression) {
 // Bad
 for (initialization; condition; expression) statement;
 ```
+
+## Functions
