@@ -1,6 +1,6 @@
 # JavaScript Style Guide
 
-All code in any code-base should look like a single person typed it, no matter how many people contributed.
+> All code in any code-base should look like a single person typed it, no matter how many people contributed. - idiomatic.js
 
 ## Indentation
 
@@ -70,9 +70,11 @@ color = '#D96AB6';
 color = '#d96ab6';
 ```
 
-## Whitespaces
+## Spacing
 
-Add spaces between **operators** (`=`, `>`, `*`, etc).
+Parentheses<sup>()</sup>, brackets, and all other commas are not followed by new lines or indented children.
+
+Add whitespaces between **operators** (`=`, `>`, `*`, etc).
 
 ```javascript
 // Good
@@ -86,7 +88,7 @@ for (i=0;i<10;i++) {
 }
 ```
 
-Add spaces **outside** parentheses<sup>()</sup> but avoid it inside.
+Add whitespaces **outside** parentheses<sup>()</sup> but avoid it inside.
 
 ```javascript
 // Good
@@ -102,7 +104,7 @@ if( x > 10 ){
 
 ## Conditionals
 
-Avoid inline conditionals. Every conditional (with single or multiple statements) should use **braces** <sup>{}</sup>.
+Avoid inline conditionals. Every conditional (with single or multiple statements) should use **curly brackets** <sup>{}</sup>.
 
 ```javascript
 // Good
@@ -124,7 +126,7 @@ else statement;
 
 ## Loops
 
-Avoid inline loops. Every loop (with single or multiple statements) should use **braces** <sup>{}</sup>.
+Avoid inline loops. Every loop (with single or multiple statements) should use **curly brackets** <sup>{}</sup>.
 
 ```javascript
 // Good
