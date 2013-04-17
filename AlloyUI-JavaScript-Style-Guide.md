@@ -138,6 +138,8 @@ if( x > 10 ){
 }
 ```
 
+Empty lines have no trailing spaces.
+
 ## Conditionals
 
 Avoid inline conditionals. Every conditional (with single or multiple statements) should use **curly brackets** <sup>{}</sup>.
