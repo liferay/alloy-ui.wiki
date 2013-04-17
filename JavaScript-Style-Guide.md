@@ -74,8 +74,8 @@ Prefer single quotes<sup>'</sup> over double quotes<sup>"</sup>.
 
 ```javascript
 // Right
-string = '<li>Lorem Ipsum</li>';
+string = '<p>Lorem Ipsum</p>';
 
 // Wrong
-string = "<li>Lorem Ipsum</li>";
+string = "<p>Lorem Ipsum</p>";
 ```
