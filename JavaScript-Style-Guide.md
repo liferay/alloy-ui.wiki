@@ -48,6 +48,8 @@ while (condition) statement;
 
 ## Conditionals
 
+Avoid inline conditionals. Every conditionals with single or multiple statements should use **braces** <sup>{}</sup>.
+
 ```javascript
 // Right
 if (condition) {
