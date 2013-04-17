@@ -24,7 +24,7 @@ while (condition) {
 }
 ```
 
-Make sure to install [Editor Config's](http://editorconfig.org/) plugin on your code editor and you'll be all set. All AlloyUI projects contains a `.editorconfig` file that automatically set some indentation definitions.
+Make sure to install [Editor Config's](http://editorconfig.org/) plugin on your code editor and you'll be all set. Every single AlloyUI project contains a `.editorconfig` file that automatically set some indentation definitions.
 
 ## Comments
 
