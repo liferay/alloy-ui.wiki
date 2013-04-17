@@ -175,5 +175,3 @@ for (initialization; condition; expression) {
 // Bad
 for (initialization; condition; expression) statement;
 ```
-
-## Functions
