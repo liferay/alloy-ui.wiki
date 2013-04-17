@@ -12,14 +12,16 @@ Make sure to install [Editor Config's](http://editorconfig.org/) plugin on your 
 
 See [YUIDoc's comment syntax](http://yui.github.io/yuidoc/syntax/index.html). You could also check our [API Docs Guideline](https://github.com/liferay/alloy-ui/wiki/API-Docs-Guidelines).
 
-/*## Variables
+<!--
+## Variables
 
 ### Hexidecimal colors are written uppercase.
 
 ```javascript
 var color = '#D96666';
 ```
-*/
+-->
+
 ## Loops
 
 Avoid inline loops. Every loop with single or multiple statements should use **braces** <sup>{}</sup>.
