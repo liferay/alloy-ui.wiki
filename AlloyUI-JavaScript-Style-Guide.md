@@ -2,6 +2,10 @@
 
 All code in any code-base should look like a single person typed it, no matter how many people contributed.
 
+## Linting
+
+Use [JSHint](http://www.jshint.com/) to detect errors and potential problems. Every AlloyUI project has a Yogi  task for linting JavaScript files: `ya build`. The options for JSHint are stored in a `.jshintrc` file.
+
 ## Indentation
 
 The unit of indentation is **four spaces**. Never mix spaces and tabs.
