@@ -56,7 +56,7 @@ var foo = 'foo';
 
 ## Strings
 
-Prefer **single quotes**<sup>'</sup> over double quotes<sup>"</sup>.
+Prefer single quotes<sup>'</sup> over double quotes<sup>"</sup>.
 
 ```javascript
 // Good
