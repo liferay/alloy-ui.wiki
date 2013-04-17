@@ -4,7 +4,7 @@ All code in any code-base should look like a single person typed it, no matter h
 
 ## Linting
 
-Use [JSHint](http://www.jshint.com/) to detect errors and potential problems. Every AlloyUI project has a Yogi  task for linting JavaScript files: `ya build`.
+Use [JSHint](http://www.jshint.com/) to detect errors and potential problems. You can run it by using a [Yogi Alloy](http://github.com/liferay/yogi-alloy)'s build task: `ya build`.
 
 The options for JSHint are stored in a `.jshintrc` file.
 
@@ -24,7 +24,7 @@ while (condition) {
 }
 ```
 
-Every single AlloyUI project contains a `.editorconfig` file that automatically set some indentation definitions. Just make sure to install [Editor Config's](http://editorconfig.org/) plugin on your code editor and you'll be all set.
+Every AlloyUI project contains a `.editorconfig` file that automatically set some indentation definitions. Just make sure to install [Editor Config's](http://editorconfig.org/) plugin on your code editor and you'll be all set.
 
 ## Comments
 
