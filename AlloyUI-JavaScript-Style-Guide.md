@@ -59,12 +59,12 @@ Add spaces outside parentheses<sup>()</sup> but avoid it inside.
 ```
 // Good
 if (x > 10) {
-    // statements
+    statements
 }
 
 // Bad
 if( x > 10 ){
-    // statements
+    statements
 }
 ```
 
