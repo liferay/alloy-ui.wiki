@@ -44,12 +44,12 @@ Add spaces between operators, for example: `===`, `>`, `*`.
 
 ```
 // Good
-for (i = 0; i < 100; i++) {
+for (i = 0; i < 10; i++) {
     statements
 }
 
 // Bad
-for(i=0;i<100;i++) {
+for(i=0;i<10;i++) {
     statements
 }
 ```
