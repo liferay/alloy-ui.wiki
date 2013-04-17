@@ -40,7 +40,7 @@ var bar = "";
 
 ## Whitespaces
 
-Add spaces between operators (`===`, `>`, `*`, etc).
+Add spaces between operators (`=`, `>`, `*`, etc).
 
 ```
 // Good
@@ -54,7 +54,7 @@ for (i=0;i<10;i++) {
 }
 ```
 
-Add spaces outside parentheses<sup>()</sup> but avoid it inside parentheses<sup>()</sup>.
+Add spaces outside parentheses<sup>()</sup> but avoid it inside.
 
 ```
 // Good
