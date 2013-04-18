@@ -44,7 +44,7 @@ var foo = '';
 var bar = '';
 ```
 
-Constants are written **uppercase**.
+Constants (variables with permanent values) are written **uppercase**.
 
 ```javascript
 // Good
