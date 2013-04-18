@@ -78,7 +78,7 @@ color = '#d96ab6';
 
 ## New lines
 
-Parentheses<sup>()</sup> and commas<sup>,</sup> are **not** followed by indented children on new lines.
+Parentheses `()` and commas `,` are **not** followed by indented children on new lines.
 
 ```javascript
 // Good
@@ -95,7 +95,7 @@ YUI().use(
 );
 ```
 
-On the other hand, curly brackets<sup>{}</sup> are followed by **new lines** or indented children.
+Curly brackets `{}` are followed by **new lines** and indented children.
 
 ```javascript
 // Good
@@ -130,7 +130,19 @@ for (i=0;i<10;i++) {
 }
 ```
 
-Add spaces **outside** parentheses<sup>()</sup> but avoid it inside.
+Both function expressions and function declarations have a space after the function keyword and the function name.
+
+```javascript
+var foo = function () {
+    statements
+};
+
+function bar () {
+    statements
+}
+```
+
+Add spaces **outside** parentheses `()` but avoid it inside.
 
 ```javascript
 // Good
@@ -148,7 +160,7 @@ Empty lines have no trailing spaces.
 
 ## Conditionals
 
-Avoid inline conditionals. Every conditional (with single or multiple statements) should use **curly brackets** <sup>{}</sup>.
+Avoid inline conditionals. Every conditional (with single or multiple statements) should use **curly brackets**  `{}`. The only exception to this rule is `else if`.
 
 ```javascript
 // Good
@@ -170,7 +182,7 @@ else statement;
 
 ## Loops
 
-Avoid inline loops. Every loop (with single or multiple statements) should use **curly brackets** <sup>{}</sup>.
+Avoid inline loops. Every loop (with single or multiple statements) should use **curly brackets**  `{}`.
 
 ```javascript
 // Good
