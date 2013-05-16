@@ -1,10 +1,10 @@
 # API Docs Status
 
-✔ = Means that it's already documented.
+*✔ = Means that it's already documented.*
 
-★ = Means that it needs to be documented.
+*★ = Means that it needs to be documented.*
 
-✘ = Means that it can't be documented.
+*✘ = Means that it can't be documented.*
 
 Folder | File | Status
 ---  | --- | ---
