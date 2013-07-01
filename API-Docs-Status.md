@@ -8,12 +8,12 @@
 
 Folder | File | Responsible | Status
 ---  | --- | --- | ---
-aui-ace-editor | aui-ace-autocomplete-base.js | - | ★
-aui-ace-editor | aui-ace-autocomplete-freemarker.js | - | ★
-aui-ace-editor | aui-ace-autocomplete-list.js | - | ★
+aui-ace-editor | aui-ace-autocomplete-base.js | @ipeychev | ★
+aui-ace-editor | aui-ace-autocomplete-freemarker.js | @ipeychev | ★
+aui-ace-editor | aui-ace-autocomplete-list.js | @ipeychev | ★
 aui-ace-editor | aui-ace-autocomplete-plugin.js | - | ✘
-aui-ace-editor | aui-ace-autocomplete-templateprocessor.js | - | ★
-aui-ace-editor | aui-ace-autocomplete-velocity.js | - | ★
+aui-ace-editor | aui-ace-autocomplete-templateprocessor.js | @ipeychev | ★
+aui-ace-editor | aui-ace-autocomplete-velocity.js | @ipeychev | ★
 aui-ace-editor | aui-ace-editor.js | - | ✔
 aui-aria | aui-aria-attributes.js | - | ✘
 aui-aria |aui-aria-roles.js | - | ✘
