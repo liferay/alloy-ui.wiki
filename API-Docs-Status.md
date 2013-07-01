@@ -96,8 +96,8 @@ aui-scheduler | aui-scheduler-view-week.js | - | ★
 aui-search | aui-search-ternary-search-node.js | - | ★
 aui-search | aui-search-ternary-search-tree.js | - | ★
 aui-selector | aui-selector.js | - | ★
-aui-sortable | aui-sortable-layout.js | @eduardolundgren | ★
-aui-sortable | aui-sortable-list.js | @eduardolundgren | ★
+aui-sortable | aui-sortable-layout.js | @brunobasto | ★
+aui-sortable | aui-sortable-list.js | @brunobasto | ★
 aui-tabview | aui-tabview.js | - | ✔
 aui-text-unicode | aui-text-data-unicode.js | - | ✘
 aui-text-unicode | aui-text-unicode.js | - | ✔
