@@ -68,7 +68,7 @@ aui-form-validator | aui-form-validator.js | - | ★
 aui-image-cropper | aui-image-cropper.js | - | ✔
 aui-image-viewer | aui-image-viewer-base.js | - | ✔
 aui-image-viewer | aui-image-viewer-gallery.js | - | ✔
-aui-image-viewer | aui-image-viewer-media.js | - | ★
+aui-image-viewer | aui-image-viewer-media.js | @zenorocha | ★
 aui-io | aui-io-request.js | - | ✔
 aui-messaging | aui-messaging.js | - | ✘
 aui-modal | aui-modal.js | - | ✔
