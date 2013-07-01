@@ -64,7 +64,7 @@ aui-form-builder | aui-form-builder-field-radio.js | - | ★
 aui-form-builder | aui-form-builder-field-select.js | - | ★
 aui-form-builder | aui-form-builder-field-text.js | - | ★
 aui-form-builder | aui-form-builder-field-textarea.js | - | ★
-aui-form-validator | aui-form-validator.js | - | ★
+aui-form-validator | aui-form-validator.js | @zenorocha | ★
 aui-image-cropper | aui-image-cropper.js | - | ✔
 aui-image-viewer | aui-image-viewer-base.js | - | ✔
 aui-image-viewer | aui-image-viewer-gallery.js | - | ✔
