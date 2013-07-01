@@ -40,10 +40,10 @@ aui-color-picker | aui-hsva-palette-modal.js | @ipeychev | ★
 aui-color-picker | aui-hsva-palette.js | @ipeychev | ★
 aui-component | aui-component.js | - | ★
 aui-datatable | aui-datatable-core.js | - | ✘
-aui-datatable | aui-datatable-edit.js | - | ★
-aui-datatable | aui-datatable-highlight.js | - | ★
-aui-datatable | aui-datatable-property-list.js | - | ★
-aui-datatable | aui-datatable-selection.js | - | ★
+aui-datatable | aui-datatable-edit.js | @brunobasto | ★
+aui-datatable | aui-datatable-highlight.js | @brunobasto | ★
+aui-datatable | aui-datatable-property-list.js | @brunobasto | ★
+aui-datatable | aui-datatable-selection.js | @brunobasto | ★
 aui-datatype | aui-datatype.js | - | ★
 aui-debounce | aui-debounce.js | - | ✘
 aui-diagram-builder | aui-diagram-builder-base.js | @brunobasto | ★
