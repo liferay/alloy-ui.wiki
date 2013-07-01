@@ -17,29 +17,29 @@ aui-ace-editor | aui-ace-autocomplete-velocity.js | @ipeychev | ★
 aui-ace-editor | aui-ace-editor.js | - | ✔
 aui-aria | aui-aria-attributes.js | - | ✘
 aui-aria |aui-aria-roles.js | - | ✘
-aui-aria |aui-aria.js | - | ★
+aui-aria |aui-aria.js | @eduardolundgren | ★
 aui-arraysort | aui-arraysort.js | - | ✔
 aui-audio | aui-audio.js | - | ✔
-aui-autosize | aui-autosize-iframe.js | - | ★
+aui-autosize | aui-autosize-iframe.js | @eduardolundgren | ★
 aui-base | aui-aliases.js | - | ✘
 aui-base | aui-base.js | - | ✘
 aui-base | aui-html5-shiv.js | - | ✘
 aui-base | aui-lang.js | - | ✘
 aui-base | aui-loader.js | - | ✘
 aui-base | aui-ready.js | - | ✘
-aui-button | aui-button-core.js | - | ★
+aui-button | aui-button-core.js | @brunobasto | ★
 aui-carousel | aui-carousel.js | - | ✔
 aui-char-counter | aui-char-counter.js | - | ✔
 aui-classnamemanager | aui-classnamemanager.js | - | ✘
-aui-collection | aui-linkedset.js | - | ★
-aui-collection | aui-map.js | - | ★
-aui-collection | aui-set.js | - | ★
-aui-color-picker | aui-color-palette.js | - | ★
-aui-color-picker | aui-color-picker-base.js | - | ★
-aui-color-picker | aui-color-picker-popover.js | - | ★
-aui-color-picker | aui-hsv-palette.js | - | ★
-aui-color-picker | aui-hsva-palette-modal.js | - | ★
-aui-color-picker | aui-hsva-palette.js | - | ★
+aui-collection | aui-linkedset.js | @eduardolundgren | ★
+aui-collection | aui-map.js | @eduardolundgren | ★
+aui-collection | aui-set.js | @eduardolundgren | ★
+aui-color-picker | aui-color-palette.js | @ipeychev | ★
+aui-color-picker | aui-color-picker-base.js | @ipeychev | ★
+aui-color-picker | aui-color-picker-popover.js | @ipeychev | ★
+aui-color-picker | aui-hsv-palette.js | @ipeychev | ★
+aui-color-picker | aui-hsva-palette-modal.js | @ipeychev | ★
+aui-color-picker | aui-hsva-palette.js | @ipeychev | ★
 aui-component | aui-component.js | - | ★
 aui-datatable | aui-datatable-core.js | - | ✘
 aui-datatable | aui-datatable-edit.js | - | ★
