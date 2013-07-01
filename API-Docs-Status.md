@@ -77,8 +77,8 @@ aui-modal | aui-modal.js | - | ✔
 aui-node | aui-node-base.js | - | ✔
 aui-node | aui-node-html5-print.js | - | ★
 aui-node | aui-node-html5.js | - | ✔
-aui-pagination | aui-pagination.js | - | ★
-aui-palette | aui-palette.js | - | ★
+aui-pagination | aui-pagination.js | @brunobasto | ★
+aui-palette | aui-palette.js | @ipeychev | ★
 aui-parse-content | aui-parse-content.js | - | ✔
 aui-popover | aui-popover.js | - | ✔
 aui-progressbar | aui-progressbar.js | - | ✔
