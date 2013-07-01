@@ -27,7 +27,7 @@ aui-base | aui-html5-shiv.js | - | ✘
 aui-base | aui-lang.js | - | ✘
 aui-base | aui-loader.js | - | ✘
 aui-base | aui-ready.js | - | ✘
-aui-button | aui-button-core.js | @brunobasto | ★
+aui-button | aui-button-core.js | @zenorocha | ★
 aui-carousel | aui-carousel.js | - | ✔
 aui-char-counter | aui-char-counter.js | - | ✔
 aui-classnamemanager | aui-classnamemanager.js | - | ✘
