@@ -6,7 +6,7 @@
 
 *✘ = Means that it can't be documented.*
 
-Folder | File | Responsible | Status
+Folder | File | PO | Status
 ---  | --- | --- | ---
 aui-ace-editor | aui-ace-autocomplete-base.js | @ipeychev | ★
 aui-ace-editor | aui-ace-autocomplete-freemarker.js | @ipeychev | ★
@@ -48,13 +48,13 @@ aui-datatable | aui-datatable-property-list.js | - | ★
 aui-datatable | aui-datatable-selection.js | - | ★
 aui-datatype | aui-datatype.js | - | ★
 aui-debounce | aui-debounce.js | - | ✘
-aui-diagram-builder | aui-diagram-builder-base.js | - | ★
-aui-diagram-builder | aui-diagram-builder-connector.js | - | ★
-aui-diagram-builder | aui-diagram-builder-impl.js | - | ★
-aui-event | aui-event-base.js | - | ★
-aui-event | aui-event-delegate-change.js | - | ★
-aui-event | aui-event-delegate-submit.js | - | ★
-aui-event | aui-event-input.js | - | ★
+aui-diagram-builder | aui-diagram-builder-base.js | @brunobasto | ★
+aui-diagram-builder | aui-diagram-builder-connector.js | @brunobasto | ★
+aui-diagram-builder | aui-diagram-builder-impl.js | @brunobasto | ★
+aui-event | aui-event-base.js | @ipeychev | ★
+aui-event | aui-event-delegate-change.js | @ipeychev | ★
+aui-event | aui-event-delegate-submit.js | @ipeychev | ★
+aui-event | aui-event-input.js | @ipeychev | ★
 aui-form-builder | aui-form-builder-base.js | - | ★
 aui-form-builder | aui-form-builder-field-base.js | - | ★
 aui-form-builder | aui-form-builder-field-button.js | - | ★
@@ -98,8 +98,8 @@ aui-scheduler | aui-scheduler-view-week.js | - | ★
 aui-search | aui-search-ternary-search-node.js | - | ★
 aui-search | aui-search-ternary-search-tree.js | - | ★
 aui-selector | aui-selector.js | - | ★
-aui-sortable | aui-sortable-layout.js | - | ★
-aui-sortable | aui-sortable-list.js | - | ★
+aui-sortable | aui-sortable-layout.js | @eduardolundgren | ★
+aui-sortable | aui-sortable-list.js | @eduardolundgren | ★
 aui-tabview | aui-tabview.js | - | ✔
 aui-text-unicode | aui-text-data-unicode.js | - | ✘
 aui-text-unicode | aui-text-unicode.js | - | ✔
@@ -112,7 +112,7 @@ aui-tree | aui-tree-io.js | - | ✔
 aui-tree | aui-tree-node.js | - | ✔ 
 aui-tree | aui-tree-paginator.js | - | ✔ 
 aui-tree | aui-tree-view.js | - | ✔ 
-aui-url | aui-url.js | - | ★
+aui-url | aui-url.js | @eduardolundgren | ★
 aui-video | aui-video.js | - | ✔ 
 aui-viewport | aui-viewport.js | - | ✘
 aui-widget-toolbars | aui-widget-toolbars.js | - | ★
