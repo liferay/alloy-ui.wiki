@@ -7,7 +7,7 @@
 *✘ = Means that it can't be documented.*
 
 Folder | File | Responsible | Status
----  | --- | ---
+---  | --- | --- | ---
 aui-ace-editor | aui-ace-autocomplete-base.js | - | ★
 aui-ace-editor | aui-ace-autocomplete-freemarker.js | - | ★
 aui-ace-editor | aui-ace-autocomplete-list.js | - | ★
