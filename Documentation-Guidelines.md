@@ -1,3 +1,7 @@
+> Under construction.
+
+---
+
 All code should be properly documented using [YUIDoc syntax](http://yui.github.io/yuidoc/syntax/index.html), so when you are writing source code documentation, make sure that...
 
 * **1) Methods are described using simple present tense;**
