@@ -251,10 +251,3 @@ for (initialization; condition; expression) {
 // Bad
 for (initialization; condition; expression) statement;
 ```
-
-## References
-
-* [Google JavaScript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
-* [Douglas Crockford's Code Conventions for JavaScript](http://javascript.crockford.com/code.html)
-* [idiomatic.js](https://github.com/rwldrn/idiomatic.js/)
-* [jQuery JavaScript Style Guide](http://contribute.jquery.org/style-guide/js/)
