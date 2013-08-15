@@ -26,7 +26,7 @@ Every AlloyUI project contains a `.editorconfig` file that automatically set som
 
 ## Comments
 
-See [YUIDoc's comment syntax](http://yui.github.io/yuidoc/syntax/index.html). You could also check our [API Docs Guideline](https://github.com/liferay/alloy-ui/wiki/API-Docs-Guidelines).
+See [YUIDoc's comment syntax](http://yui.github.io/yuidoc/syntax/index.html). You could also check our [Documentation Guideline](https://github.com/liferay/alloy-ui/wiki/Documentation-Guidelines).
 
 ## Semicolons
 
