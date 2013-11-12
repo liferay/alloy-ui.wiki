@@ -26,6 +26,7 @@ aui-base | aui-lang.js | ✘
 aui-base | aui-loader.js | ✘
 aui-base | aui-ready.js | ✘
 aui-button | aui-button-core.js | ★
+aui-button | aui-button-search-cancel.js | ★
 aui-carousel | aui-carousel.js | ✔
 aui-char-counter | aui-char-counter.js | ✔
 aui-classnamemanager | aui-classnamemanager.js | ✘
