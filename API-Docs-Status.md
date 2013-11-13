@@ -113,6 +113,8 @@ aui-timer | aui-timer.js | ★
 aui-toggler | aui-toggler-base.js | ✔
 aui-toggler | aui-toggler-delegate.js | ✔
 aui-toolbar | aui-toolbar.js | ✔
+aui-tooltip | aui-tooltip-base.js | ✔
+aui-tooltip | aui-tooltip-delegate.js | ✔
 aui-tree | aui-tree-data.js | ✔ 
 aui-tree | aui-tree-io.js | ✔ 
 aui-tree | aui-tree-node.js | ✔ 
@@ -121,4 +123,7 @@ aui-tree | aui-tree-view.js | ✔
 aui-url | aui-url.js | ★
 aui-video | aui-video.js | ✔ 
 aui-viewport | aui-viewport.js | ✘
-aui-widget-toolbars | aui-widget-toolbars.js | ★
+aui-widget | aui-widget-cssclass.js | ✔
+aui-widget | aui-widget-position-align-suggestion.js | ✔
+aui-widget | aui-widget-toolbars.js | ★
+aui-widget | aui-widget-trigger.js | ✔
