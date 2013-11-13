@@ -107,6 +107,8 @@ aui-sortable | aui-sortable-list.js | ★
 aui-tabview | aui-tabview.js | ✔
 aui-text-unicode | aui-text-data-unicode.js | ✘
 aui-text-unicode | aui-text-unicode.js | ✔
+aui-timepicker | aui-timepicker-native.js | ✔
+aui-timepicker | aui-timepicker.js | ✔
 aui-timer | aui-timer.js | ★
 aui-toggler | aui-toggler-base.js | ✔
 aui-toggler | aui-toggler-delegate.js | ✔
