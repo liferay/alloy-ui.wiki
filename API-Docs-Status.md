@@ -13,8 +13,8 @@ aui-ace-editor | aui-ace-autocomplete-plugin.js | ✔
 aui-ace-editor | aui-ace-autocomplete-templateprocessor.js | ✔
 aui-ace-editor | aui-ace-autocomplete-velocity.js | ✔
 aui-ace-editor | aui-ace-editor.js | ✔
-aui-aria | aui-aria-attributes.js | ✘
-aui-aria |aui-aria-roles.js | ✘
+aui-aria | aui-aria-attributes.js | ✔
+aui-aria |aui-aria-roles.js | ✔
 aui-aria |aui-aria.js | ★
 aui-arraysort | aui-arraysort.js | ✔
 aui-audio | aui-audio.js | ✔
