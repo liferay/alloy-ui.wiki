@@ -45,6 +45,7 @@ aui-datatable | aui-datatable-edit.js | ★
 aui-datatable | aui-datatable-highlight.js | ★
 aui-datatable | aui-datatable-property-list.js | ★
 aui-datatable | aui-datatable-selection.js | ★
+aui-datatype | aui-datatype-data-parse.js | ✔
 aui-datatype | aui-datatype.js | ★
 aui-debounce | aui-debounce.js | ✘
 aui-diagram-builder | aui-diagram-builder-base.js | ★
