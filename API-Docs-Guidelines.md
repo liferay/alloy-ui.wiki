@@ -22,7 +22,7 @@ All code should be properly documented using [YUIDoc syntax](http://yui.github.i
 	 */
 	```
 
-* **2) There's no `<a>` tag pointing to a broken url;**
+* **2) There's no HTML tag, only Markdown will be accepted;**
 
 	*Wrong:*
 
@@ -30,7 +30,7 @@ All code should be properly documented using [YUIDoc syntax](http://yui.github.i
 	/**
 	 * Holds the page items as a NodeList. The list could be queried
 	 * from the DOM trough Widget HTML_PARSER or generated if
-	 * <a href="Paginator.html#config_total">total</a> attribute is specified.
+	 * <a href="Pagination.html#attr_total">total</a> attribute is specified.
 	 */
 	```
 
@@ -40,7 +40,7 @@ All code should be properly documented using [YUIDoc syntax](http://yui.github.i
 	/**
 	 * Holds the page items as a NodeList. The list could be queried
 	 * from the DOM trough Widget HTML_PARSER or generated if
-	 * <code>total</code> attribute is specified.
+	 * [total](Pagination.html#attr_total) attribute is specified.
 	 */
 	```
 
@@ -65,32 +65,6 @@ All code should be properly documented using [YUIDoc syntax](http://yui.github.i
 	 *
 	 * @attribute formatter
 	 * @type Function
-	 */
-	```
-
-* **4) Every piece of code needs to wrapped into a `<code>` tag;**
-
-	*Wrong:*
-
-	```
-	/**
-	 * Sets the activeIndex attribute to the previous index.
-	 *
-	 * @method _updateIndexPrev
-	 * @param options
-	 * @protected
-	 */
-	```
-
-	*Right:*
-
-	```
-	/**
-	 * Sets the <code>activeIndex</code> attribute to the previous index.
-	 *
-	 * @method _updateIndexPrev
-	 * @param options
-	 * @protected
 	 */
 	```
 
