@@ -2,7 +2,11 @@
 
 ## Linting
 
-Use [JSHint](http://www.jshint.com/) to detect errors and potential problems. This is already included into [Yogi Alloy](http://github.com/liferay/yogi-alloy)'s build task.
+Use [JSHint](http://www.jshint.com/) to detect errors and potential problems.
+
+```
+grunt jshint
+```
 
 The options for JSHint are stored in [.jshintrc](https://github.com/liferay/alloy-ui/blob/master/.jshintrc) file.
 
