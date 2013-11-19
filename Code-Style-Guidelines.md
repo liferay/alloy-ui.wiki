@@ -1,5 +1,15 @@
 > All code in any code-base should look like a single person typed it, no matter how many people contributed.
 
+## Formatting
+
+Use [JSBeautify](http://jsbeautifier.org/) to format code.
+
+```
+grunt format
+```
+
+The options are stored in [.jsbeautifyrc](https://github.com/liferay/alloy-ui/blob/master/.jsbeautifyrc) file.
+
 ## Linting
 
 Use [JSHint](http://www.jshint.com/) to detect errors and potential problems.
