@@ -15,7 +15,7 @@ The options are stored in [.jsbeautifyrc](https://github.com/liferay/alloy-ui/bl
 Use [JSHint](http://www.jshint.com/) to detect errors and potential problems.
 
 ```
-grunt jshint
+grunt lint
 ```
 
 The options for JSHint are stored in [.jshintrc](https://github.com/liferay/alloy-ui/blob/master/.jshintrc) file.
