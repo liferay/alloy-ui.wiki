@@ -92,4 +92,26 @@ All code should be properly documented using [YUIDoc syntax](http://yui.github.i
  * @type Boolean
  */
 	```
+
+* **5) Always wrap `@param` and `@type` with `{Type}` for consistency;**
+
+	*Wrong:*
+
+	```
+/**
+ * A base class for Audio.
+ *
+ * @param config {Object} Object literal specifying widget configuration properties.
+ */
+	```
+	
+	*Right:*
+
+	```
+/**
+ * A base class for Audio.
+ * 
+ * @param {Object} config Object literal specifying widget configuration properties.
+ */
+	```
 And remember you just need to follow a pattern :)
