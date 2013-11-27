@@ -68,4 +68,28 @@ All code should be properly documented using [YUIDoc syntax](http://yui.github.i
 	 */
 	```
 
+* **4) Line break should use 80 columns for comments;**
+
+	*Wrong:*
+
+	```
+	/**
+         * If `true` the render phase will be automatically invoked preventing the `.render()` manual call.
+         *
+         * @attribute render
+         * @type Boolean
+         */
+	```
+	
+	*Right:*
+
+	```
+	/**
+         * If `true` the render phase will be automatically invoked
+         * preventing the `.render()` manual call.
+         *
+         * @attribute render
+         * @type Boolean
+         */
+	```
 And remember you just need to follow a pattern :)
