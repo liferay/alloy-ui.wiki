@@ -73,23 +73,23 @@ All code should be properly documented using [YUIDoc syntax](http://yui.github.i
 	*Wrong:*
 
 	```
-	/**
-         * If `true` the render phase will be automatically invoked preventing the `.render()` manual call.
-         *
-         * @attribute render
-         * @type Boolean
-         */
+/**
+ * If `true` the render phase will be automatically invoked preventing the `.render()` manual call.
+ *
+ * @attribute render
+ * @type Boolean
+ */
 	```
 	
 	*Right:*
 
 	```
-	/**
-         * If `true` the render phase will be automatically invoked
-         * preventing the `.render()` manual call.
-         *
-         * @attribute render
-         * @type Boolean
-         */
+/**
+ * If `true` the render phase will be automatically invoked
+ * preventing the `.render()` manual call.
+ *
+ * @attribute render
+ * @type Boolean
+ */
 	```
 And remember you just need to follow a pattern :)
