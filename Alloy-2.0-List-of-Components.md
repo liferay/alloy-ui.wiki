@@ -1,5 +1,4 @@
 Here you can find the list of all AlloyUI components.
----
 
 **✔ = Means that it's already done.**
 
