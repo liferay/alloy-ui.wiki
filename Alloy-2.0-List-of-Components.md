@@ -58,11 +58,11 @@ Here you can find the list of all AlloyUI components.
         </tr>
         <tr>
             <td>aui-autosize</td>
-            <td>★</td>
-            <td>★</td>
+            <td>✘</td>
+            <td>✘</td>
             <td></td>
-            <td></td>
-            <td>★</td>
+            <td>✔</td>
+            <td>✘</td>
         </tr>
         <tr>
             <td>aui-base</td>
