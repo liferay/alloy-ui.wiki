@@ -93,7 +93,7 @@ All code should be properly documented using [YUIDoc syntax](http://yui.github.i
  */
 	```
 
-* **5) Always wrap `@param` and `@type` with `{Type}` for consistency;**
+* **5) Always wrap `@param` with `{Type}` for consistency;**
 
 	*Wrong:*
 
