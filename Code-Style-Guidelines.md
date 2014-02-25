@@ -58,15 +58,15 @@ test()
 
 ## Variables
 
-All variables should be declared **before** used. Avoid multiple var statements.
+All variables should be declared **before** used. Multiple var statements are allowed.
 
 ```javascript
 // Good
-var foo = '',
-    bar = '';
+var foo = '';
+var bar = '';
 
 // Bad
-var foo = '';
+foo = '';
 var bar = '';
 ```
 
