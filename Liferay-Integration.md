@@ -10,7 +10,7 @@ Common questions about how AlloyUI is integrated with Liferay.
         </tr>
         <tr>
             <td>2.0.x</td>
-            <td>not using</td>
+            <td>6.2.x</td>
         </tr>
         <tr>
             <td>1.7.0</td>
@@ -18,11 +18,11 @@ Common questions about how AlloyUI is integrated with Liferay.
         </tr>
         <tr>
             <td>1.6.1</td>
-            <td>6.2.x (master)</td>
+            <td>not using</td>
         </tr>
         <tr>
             <td>1.6.0</td>
-            <td>6.2.x (master)</td>
+            <td>not using</td>
         </tr>
         <tr>
             <td>1.5.1</td>
