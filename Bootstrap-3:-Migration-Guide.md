@@ -1,3 +1,5 @@
+This is a live guide to help you migrate from AlloyUI 2 (which uses [Bootstrap 2](http://getbootstrap.com/2.3.2/)) to AlloyUI 3 (which uses [Bootstrap 3](http://getbootstrap.com/)).
+
 ### Major Changes to the Grid
 
 Bootstrap 3 still features a 12-column grid, but many of the CSS class names have completely changed:
