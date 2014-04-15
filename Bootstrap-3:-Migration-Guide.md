@@ -1,4 +1,4 @@
-This is a live guide to help you migrate from AlloyUI 2 (which uses [Bootstrap 2](http://getbootstrap.com/2.3.2/)) to AlloyUI 3 (which uses [Bootstrap 3](http://getbootstrap.com/)).
+This is a live guide to help you migrate from AlloyUI 2 (which uses [Bootstrap 2](http://getbootstrap.com/2.3.2/)) to AlloyUI 3 (which uses [Bootstrap 3](http://getbootstrap.com/)). Bootstrap 3 is not backwards compatible with v2.x., so please check the **[official migration guide](http://getbootstrap.com/migration/)** for detailed information.
 
 ### Major Changes to the Grid
 
@@ -15,9 +15,3 @@ Where `col-lg-*` refers to the “large” grid there are now small device grids
 ### More Base CSS Classes
 
 A consistent design in Bootstrap 3 is the use of “base” CSS class names that provide a default for elements. Just about everything uses a base class such as `col`, `btn`, `badge`, `progress`, `glyphicon`, etc… Modifier classes are then used for variations on the base element such as `btn btn-success`.
-
-### And more!
-
-Bootstrap 3 is not backwards compatible with v2.x. So please check the **[official migration guide](http://getbootstrap.com/migration/)** for more information.
-
-You might want to check the [Bootstrap 3 Upgrader](http://code.divshot.com/bootstrap3_upgrader/) too.
