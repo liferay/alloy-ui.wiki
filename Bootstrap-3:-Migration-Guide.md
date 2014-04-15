@@ -19,3 +19,5 @@ A consistent design in Bootstrap 3 is the use of “base” CSS class names that
 ### And more!
 
 Bootstrap 3 is not backwards compatible with v2.x. So please check the **[official migration guide](http://getbootstrap.com/migration/)** for more information.
+
+You might want to check the [Bootstrap 3 Upgrader](http://code.divshot.com/bootstrap3_upgrader/) too.
