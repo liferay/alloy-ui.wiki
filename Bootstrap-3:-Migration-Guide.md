@@ -1,6 +1,6 @@
 This is a live guide to help you migrate from AlloyUI 2 (which uses [Bootstrap 2](http://getbootstrap.com/2.3.2/)) to AlloyUI 3 (which uses [Bootstrap 3](http://getbootstrap.com/)).
 
-Bootstrap 3 is not backwards compatible with v2.x., so please check the **[official migration guide](http://getbootstrap.com/migration/)** for detailed information.
+Bootstrap 3 is not backwards compatible with v2.x., so please check the **[official migration guide](http://getbootstrap.com/migration/)** for detailed information. Keep in mind that this is just a high level summary.
 
 ### Major Changes to the Grid
 
