@@ -8,10 +8,13 @@ Bootstrap 3 still features a 12-column grid, but many of the CSS class names hav
 
 There is no more `span*`. There is now base column unit named `col` that is sized using `col-lg-*`. So instead of `span2` you’d now use `col col-lg-2`. This also works for offsets so `offset*` is now `col-offset-*`.
 
+> More info at: [getbootstrap.com/css/#grid](http://getbootstrap.com/css/#grid)
+
 ### Make it “Mobile-First”
 
 Where `col-lg-*` refers to the “large” grid there are now small device grids using `col-sm-*`. Use the small device grid classes, like `.col-sm-6`, to create columned layouts on phone and tablet devices (anything less than 768px).
 
+> More info at: [getbootstrap.com/css/#grid](http://getbootstrap.com/css/#grid)
 ### More Base CSS Classes
 
 A consistent design in Bootstrap 3 is the use of “base” CSS class names that provide a default for elements. Just about everything uses a base class such as `col`, `btn`, `badge`, `progress`, `glyphicon`, etc… Modifier classes are then used for variations on the base element such as `btn btn-success`.
