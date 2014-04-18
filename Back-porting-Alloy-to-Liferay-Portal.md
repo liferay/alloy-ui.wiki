@@ -19,13 +19,13 @@ Alloy Version | Liferay Version
 
 ### Backporting `alloy-ui` into `liferay-portal`
 
-* We only backport alloy-ui commits that are required, not everything on master.
+* We only backport alloy-ui commits that are required, **not everything on master**.
 
 #### Alloy 2.0.x and above
 
 ##### Syncing `alloy-ui/2.0.x` branch
 
-* Access alloy-ui repository
+* Access alloy-ui repository:
 
 		cd alloy-ui
 
@@ -39,7 +39,7 @@ Alloy Version | Liferay Version
 
 		git merge 2.0.x
 
-* Cherry pick desired alloy-ui commits. Note: Replace `1d20fc8` with the desired commit hash id:
+* Cherry pick desired alloy-ui commits. (*Note: Replace `1d20fc8` with the desired commit hash id*):
 
 		git cherry-pick 1d20fc8
 
@@ -47,7 +47,7 @@ Alloy Version | Liferay Version
 
 		grunt build
 
-* Tag this commit in git. Note: Replace `2.0.1-deprecated` with the new tag: 
+* Tag this commit in git. (*Note: Replace `2.0.1-deprecated` with the new tag*):
 
 		git tag 2.0.1-deprecated
 
@@ -67,11 +67,11 @@ Alloy Version | Liferay Version
 
 #### Updating Alloy on `liferay-portal-ee/ee-6.2.x` branch
 
-* Access liferay-portal repository
+* Access liferay-portal repository:
 
 		cd liferay-portal
 
-* Rebase or create a new branch based on upstream/6.2.x and copy the released alloy 2.0.x zip to the third-party folder:
+* Rebase or create a new branch based on upstream/6.2.x and copy the released alloy-2.0.x zip to the third-party folder in liferay-portal:
 
 		git fetch upstream ee-6.2.x:ee-6.2.x
 
@@ -87,7 +87,7 @@ Alloy Version | Liferay Version
 
 * Test if Alloy is working fine on Liferay.
 
-* Commit the new zip file. Note: Replace `1d20fc8` with the latest commit hash id ( on alloy-ui repository run *git rev-parse --short --verify HEAD* to retrieve the latest hash id ):
+* Commit the new zip file. (*Note: Replace `1d20fc8` with the latest commit hash id by running `git rev-parse --short --verify HEAD`  on the alloy-ui repository*):
 
 		git add portal-web/third-party/alloy-2.0.x.zip
 
@@ -106,7 +106,7 @@ Alloy Version | Liferay Version
 
 #### Syncing `alloy-ui/1.5.x` branch
 
-* Access alloy-ui repository
+* Access alloy-ui repository:
 
 		cd alloy-ui
 
@@ -120,17 +120,17 @@ Alloy Version | Liferay Version
 
 		git merge 1.5.x
 
-* Cherry pick desired alloy-ui commits. Note: Replace `1d20fc8` with the desired commit hash id:
+* Cherry pick desired alloy-ui commits. (*Note: Replace `1d20fc8` with the desired commit hash id*):
 
 		git cherry-pick 1d20fc8
 
-* Test alloy-ui for changes. Note: Replace `aui-module` with the modified module:
+* Test alloy-ui for changes. (*Note: Replace `aui-module` with the modified module name*):
 
 		cd src/aui-module
 
 		ant all
 
-* Tag this commit in git. Note: Replace `1.5.1` with the new tag: 
+* Tag this commit in git. (*Note: Replace `1.5.1` with the new tag*):
 
 		git tag 1.5.1
 
@@ -150,11 +150,11 @@ Alloy Version | Liferay Version
 
 #### Updating Alloy on `liferay-portal-ee/ee-6.1.x` branch
 
-* Access liferay-portal repository
+* Access liferay-portal repository:
 
 		cd liferay-portal
 
-* Rebase or create a new branch based on upstream/ee-6.1.x and copy the released alloy 1.5.x to the third-party folder:
+* Rebase or create a new branch based on upstream/ee-6.1.x and copy the released alloy 1.5.x to the third-party folder in liferay-portal:
 
 		git fetch upstream ee-6.1.x:ee-6.1.x
 
@@ -170,7 +170,7 @@ Alloy Version | Liferay Version
 
 * Test if Alloy is working fine on Liferay.
 
-* Commit the new zip file. Note: Replace `1d20fc8` with the latest commit hash id ( on alloy-ui repository run *git rev-parse --short --verify HEAD* to retrieve the latest hash id ):
+* Commit the new zip file. (*Note: Replace `1d20fc8` with the latest commit hash id by running `git rev-parse --short --verify HEAD`  on the alloy-ui repository*):
 
 		git add portal-web/third-party/alloy-1.5.0.zip
 
