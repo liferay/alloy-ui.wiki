@@ -176,6 +176,6 @@ Alloy Version | Liferay Version
 
 		git commit -a -m "LPS-XXX - Updating Alloy to 1d20fc8"
 
-* Submit the pull request to `jonmak08` or `eduardolundgren` under 6.1.x branch:
+* Submit the pull request to `jonmak08` or `eduardolundgren` under ee-6.1.x branch:
 
 		gitpr submit --reviewer=jonmak08 -b ee-6.1.x
