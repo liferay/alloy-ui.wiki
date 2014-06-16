@@ -1,3 +1,5 @@
+## `init`
+
 ```
-init > init-bower > init-yui
+init-bower > init-yui
 ```
