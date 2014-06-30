@@ -9,6 +9,10 @@ Common questions about how AlloyUI is integrated with Liferay.
             <th>Liferay</th>
         </tr>
         <tr>
+            <td>3.0.x</td>
+            <td>7.0.x</td>
+        </tr>
+        <tr>
             <td>2.0.x</td>
             <td>6.2.x</td>
         </tr>
