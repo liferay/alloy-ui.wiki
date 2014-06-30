@@ -13,6 +13,10 @@ Common questions about how AlloyUI is integrated with Liferay.
             <td>7.0.x</td>
         </tr>
         <tr>
+            <td>2.5.0</td>
+            <td>not using</td>
+        </tr>
+        <tr>
             <td>2.0.x</td>
             <td>6.2.x</td>
         </tr>
