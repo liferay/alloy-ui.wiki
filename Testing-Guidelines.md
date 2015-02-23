@@ -66,5 +66,5 @@ When ready, press Enter to begin testing.
 ```bash
 ✓ Testing started on Chrome (39.0.2171.95) / Mac OS, Firefox (30.0) / Mac OS
 ► Testing... - 43% complete (68/160) 50.47 beats/sec ETA 35 seconds
-
+```
 And voilà! Your tests will be executed on those browsers you connected, and saved test results in a jUnit style.
