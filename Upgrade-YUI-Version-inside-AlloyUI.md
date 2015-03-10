@@ -13,7 +13,8 @@
 * Based on the list of different commits run:
 	* `git cherry-pick --allow-empty --strategy=recursive -X theirs 62757e6 62c3ac4`
 	* Resolve all the cherry-pick possible conflicts, you may need to run `git cherry-pick --continue` several times.
-* Once the commits are cherry-pick sucessfully build and test all modules:
+* Once the commits are cherry-pick sucessfully, lower your node version to at most v0.11.13, since yui grunt tasks don't work with newer versions.
+* Now build and test all modules:
 	* `npm install`
 	* `grunt build`
 	* `grunt import-pure`
