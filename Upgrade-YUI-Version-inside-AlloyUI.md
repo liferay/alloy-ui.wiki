@@ -22,8 +22,8 @@
 	* `git add . && git commit -m "Build files"`
 * And push the new branch to `liferay/yui3` repository:
 	* `git push upstream patched-v3.15.0`
-* Update `[ALLOY_ROOT]/alloy.json` `"dependencies"` to use the new `patched-v3.15.0` branch.
+* Update `[ALLOY_ROOT]/bower.json` `"dependencies"` to use the new `patched-v3.15.0` branch.
 * Update `[ALLOY_ROOT]/alloy.json` `"yuiversion"` to `patched-v3.15.0`
 * Rebuild AllloyUI from `[ALLOY_ROOT]` folder:
-	* `grunt all`
-	* `grunt test`
+	* `gulp build`
+	* `gulp test`
