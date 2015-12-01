@@ -1,5 +1,3 @@
-# Releasing AlloyUI
-
 This page documents the steps that need to be taken when releasing a new version of AlloyUI.
 
 ## Releasing master or master-deprecated
