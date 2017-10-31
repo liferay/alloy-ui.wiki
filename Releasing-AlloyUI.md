@@ -24,6 +24,6 @@ The initial steps are the same for all releases. When releasing master we also n
 4. Create a commit that includes the **build** folder (you'll need to pass a force flag to git for this to be done, since **build** is ignored by default, like this: `git add build -f`). [Diff Example](https://github.com/liferay/alloy-ui/commit/6937bd466db75bfdb5a971033b319bb01697ed8b).
 5. Create a tag for the next version (the tag name should be the version name).
 6. Push the tag (but **DO NOT** push the commit with the build files to master nor to master-deprecated).
-7. Run `gulp release`, which will create the version's zip file.
-8. Add the generated zip file to the release in github. [Release example](https://github.com/liferay/alloy-ui/releases/tag/3.0.2-deprecated.1).
-9. Publish to NPM by running `npm publish` for master, or `npm publish --tag deprecated` for master-deprecated (this will require publishing permissions for NPM, so if you don't have them talk to someone that does, like [@mairatma](https://github.com/mairatma) or [@jonmak08](https://github.com/jonmak08)).
+7. Publish to NPM by running `npm publish` for master, or `npm publish --tag deprecated` for master-deprecated (this will require publishing permissions for NPM, so if you don't have them talk to someone that does, like [@mairatma](https://github.com/mairatma) or [@jonmak08](https://github.com/jonmak08)).
+8. Run `gulp release`, which will create the version's zip file.
+9. Add the generated zip file to the release in github. [Release example](https://github.com/liferay/alloy-ui/releases/tag/3.0.2-deprecated.1).
